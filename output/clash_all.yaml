@@ -18,16 +18,171 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
+- name: 其他-001
+  type: vless
+  network: ws
+  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
+  server: 104.19.52.70
+  servername: edge-fef90023.pages.dev
+  port: 8443
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: edge-fef90023.pages.dev
+    path: /fp=chrome
+- name: 罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.17
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-002 |1.4MB/s
+  type: http
+  server: 193.176.84.27
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-003 |1.3MB/s
+  type: http
+  server: 193.176.84.36
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  sni: www.bing.com
+- name: 罗马尼亚-004 |1.2MB/s
+  type: http
+  server: 193.176.84.32
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.30
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-006 |1.1MB/s
+  type: http
+  server: 193.176.84.40
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-007 |1.0MB/s
+  type: http
+  server: 193.176.84.23
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-008 |1.0MB/s
+  type: http
+  server: 193.176.84.26
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-009 |1020KB/s
+  type: http
+  server: 193.176.84.22
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-010 |968KB/s
+  type: http
+  server: 193.176.84.37
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-011 |943KB/s
+  type: http
+  server: 193.176.84.34
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-012 |891KB/s
+  type: http
+  server: 193.176.84.31
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-013 |768KB/s
+  type: http
+  server: 193.176.84.24
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-014 |731KB/s
+  type: http
+  server: 193.176.84.19
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-015 |639KB/s
+  type: http
+  server: 193.176.84.20
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-016 |622KB/s
+  type: http
+  server: 193.176.84.21
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-017 |586KB/s
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-018 |557KB/s
+  type: http
+  server: 193.176.84.39
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 罗马尼亚-019 |554KB/s
+  type: http
+  server: 193.176.84.38
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  type: http
+  server: 138.199.35.215
+  port: 9002
+  skip-cert-verify: true
+  tls: true
 - name: 美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 38.28.193.188
   port: 443
   skip-cert-verify: true
   tls: true
-- name: 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+- name: 美国-003 |1.0MB/s|TK-US|GPT⁺-US
   type: http
-  server: 209.148.53.153
-  port: 8090
+  server: 138.199.35.198
+  port: 9002
   skip-cert-verify: true
   tls: true
 - name: 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
@@ -54,6 +209,12 @@ proxies:
   port: 9002
   skip-cert-verify: true
   tls: true
+- name: 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  type: http
+  server: 209.148.53.153
+  port: 8090
+  skip-cert-verify: true
+  tls: true
 - name: 罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   type: http
   server: 193.176.84.35
@@ -61,152 +222,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
-  type: http
-  server: 193.176.84.17
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-003 |1.4MB/s
-  type: http
-  server: 193.176.84.27
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-004 |1.3MB/s
-  type: http
-  server: 193.176.84.36
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  sni: www.bing.com
-- name: 罗马尼亚-005 |1.2MB/s
-  type: http
-  server: 193.176.84.32
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-006 |1.1MB/s
-  type: http
-  server: 193.176.84.40
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-007 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
-  type: http
-  server: 193.176.84.30
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-008 |1.0MB/s
-  type: http
-  server: 193.176.84.26
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-009 |1.0MB/s
-  type: http
-  server: 193.176.84.23
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-010 |1020KB/s
-  type: http
-  server: 193.176.84.22
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-011 |968KB/s
-  type: http
-  server: 193.176.84.37
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-012 |943KB/s
-  type: http
-  server: 193.176.84.34
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-013 |891KB/s
-  type: http
-  server: 193.176.84.31
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-014 |768KB/s
-  type: http
-  server: 193.176.84.24
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-015 |731KB/s
-  type: http
-  server: 193.176.84.19
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-016 |639KB/s
-  type: http
-  server: 193.176.84.20
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-017 |622KB/s
-  type: http
-  server: 193.176.84.21
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-018 |586KB/s
-  type: http
-  server: 193.176.84.25
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-019 |557KB/s
-  type: http
-  server: 193.176.84.39
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 罗马尼亚-020 |554KB/s
-  type: http
-  server: 193.176.84.38
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  type: http
-  server: 138.199.35.215
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-- name: 美国-005 |1.0MB/s|TK-US|GPT⁺-US
-  type: http
-  server: 138.199.35.198
-  port: 9002
-  skip-cert-verify: true
-  tls: true
 - name: 其他-005
   type: vless
   network: ws
@@ -311,34 +326,35 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
+  - 其他-001
+  - 罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-002 |1.4MB/s
+  - 罗马尼亚-003 |1.3MB/s
+  - 罗马尼亚-004 |1.2MB/s
+  - 罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-006 |1.1MB/s
+  - 罗马尼亚-007 |1.0MB/s
+  - 罗马尼亚-008 |1.0MB/s
+  - 罗马尼亚-009 |1020KB/s
+  - 罗马尼亚-010 |968KB/s
+  - 罗马尼亚-011 |943KB/s
+  - 罗马尼亚-012 |891KB/s
+  - 罗马尼亚-013 |768KB/s
+  - 罗马尼亚-014 |731KB/s
+  - 罗马尼亚-015 |639KB/s
+  - 罗马尼亚-016 |622KB/s
+  - 罗马尼亚-017 |586KB/s
+  - 罗马尼亚-018 |557KB/s
+  - 罗马尼亚-019 |554KB/s
+  - 美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  - 美国-003 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
   - 荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-004 |1.6MB/s|TK-NL|GPT⁺-NL|GM-NL
+  - 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
-  - 罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
-  - 罗马尼亚-003 |1.4MB/s
-  - 罗马尼亚-004 |1.3MB/s
-  - 罗马尼亚-005 |1.2MB/s
-  - 罗马尼亚-006 |1.1MB/s
-  - 罗马尼亚-007 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
-  - 罗马尼亚-008 |1.0MB/s
-  - 罗马尼亚-009 |1.0MB/s
-  - 罗马尼亚-010 |1020KB/s
-  - 罗马尼亚-011 |968KB/s
-  - 罗马尼亚-012 |943KB/s
-  - 罗马尼亚-013 |891KB/s
-  - 罗马尼亚-014 |768KB/s
-  - 罗马尼亚-015 |731KB/s
-  - 罗马尼亚-016 |639KB/s
-  - 罗马尼亚-017 |622KB/s
-  - 罗马尼亚-018 |586KB/s
-  - 罗马尼亚-019 |557KB/s
-  - 罗马尼亚-020 |554KB/s
-  - 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-005 |1.0MB/s|TK-US|GPT⁺-US
   - 其他-005
   - 香港-021 |819KB/s
   - 以色列 002
@@ -354,34 +370,35 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies:
+  - 其他-001
+  - 罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-002 |1.4MB/s
+  - 罗马尼亚-003 |1.3MB/s
+  - 罗马尼亚-004 |1.2MB/s
+  - 罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-006 |1.1MB/s
+  - 罗马尼亚-007 |1.0MB/s
+  - 罗马尼亚-008 |1.0MB/s
+  - 罗马尼亚-009 |1020KB/s
+  - 罗马尼亚-010 |968KB/s
+  - 罗马尼亚-011 |943KB/s
+  - 罗马尼亚-012 |891KB/s
+  - 罗马尼亚-013 |768KB/s
+  - 罗马尼亚-014 |731KB/s
+  - 罗马尼亚-015 |639KB/s
+  - 罗马尼亚-016 |622KB/s
+  - 罗马尼亚-017 |586KB/s
+  - 罗马尼亚-018 |557KB/s
+  - 罗马尼亚-019 |554KB/s
+  - 美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  - 美国-003 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
   - 荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-004 |1.6MB/s|TK-NL|GPT⁺-NL|GM-NL
+  - 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
-  - 罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
-  - 罗马尼亚-003 |1.4MB/s
-  - 罗马尼亚-004 |1.3MB/s
-  - 罗马尼亚-005 |1.2MB/s
-  - 罗马尼亚-006 |1.1MB/s
-  - 罗马尼亚-007 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
-  - 罗马尼亚-008 |1.0MB/s
-  - 罗马尼亚-009 |1.0MB/s
-  - 罗马尼亚-010 |1020KB/s
-  - 罗马尼亚-011 |968KB/s
-  - 罗马尼亚-012 |943KB/s
-  - 罗马尼亚-013 |891KB/s
-  - 罗马尼亚-014 |768KB/s
-  - 罗马尼亚-015 |731KB/s
-  - 罗马尼亚-016 |639KB/s
-  - 罗马尼亚-017 |622KB/s
-  - 罗马尼亚-018 |586KB/s
-  - 罗马尼亚-019 |557KB/s
-  - 罗马尼亚-020 |554KB/s
-  - 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-005 |1.0MB/s|TK-US|GPT⁺-US
   - 其他-005
   - 香港-021 |819KB/s
   - 以色列 002
