@@ -18,82 +18,36 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- name: 🇮🇹意大利
-  server: 202.50.253.63
+- name: 🇩🇪@MTproxy22_v2ray
+  server: 185.176.204.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰香港2
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇹🇼台湾2
-  server: a54ge.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇹🇼台湾3
-  server: er8u54dh.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- name: 🇮🇹意大利2
-  server: 202.50.253.18
+- name: 🇨🇭Zurich, ZH, Switzerland
+  server: 79.127.184.75
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰香港3
-  server: 107.149.82.48
+- name: 🇨🇭Zurich, ZH, Switzerland 2
+  server: 208.69.78.133
   port: 443
-  type: vless
-  tls: true
-  uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
-  servername: www.17173.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
-    short-id: "ffd2b2c83602c884"
-  client-fingerprint: random
-  skip-cert-verify: true
-- name: 🇹🇼台湾
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- name: 🇺🇸美国3
-  server: 137.175.6.15
-  port: 443
-  type: vless
-  tls: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-  servername: www.apple.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: "757dc37bbfc27a79"
-  client-fingerprint: random
-  skip-cert-verify: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
 - name: 🇩🇪Frankfurt am Main, HE, Germany
   server: 136.176.66.193
   port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
   password: SWBJ2eOCrLJkAAA
+- name: 🇨🇦@VIPV2rayNGNP4
+  server: 192.99.151.230
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
 - name: 🇨🇭@F1lterbreakerbot-7 | 🇨🇭
   server: 79.127.184.104
   port: 19999
@@ -115,12 +69,24 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
+- name: 🇮🇹Italy
+  server: 57.131.27.21
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
 - name: 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
   server: 178.162.254.38
   port: 8388
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
+- name: 🇬🇧London, ENG, United Kingdom
+  server: 198.244.201.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇸95@oneclickvpnkeys
   server: 45.144.112.55
   port: 443
@@ -146,39 +112,6 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
-- name: 其他-002
-  server: 104.19.52.70
-  port: 8443
-  type: vless
-  tls: true
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  servername: edge-fef90023.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: edge-fef90023.pages.dev
-  skip-cert-verify: false
-- name: 🇰🇿哈萨克斯坦-001
-  server: 196.198.111.166
-  port: 8443
-  type: vless
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  servername: usr-6b09ce88-api-v3.alcors.net
-  path: /
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-- name: 🇰🇿哈萨克斯坦-002
-  server: 196.198.111.181
-  port: 8443
-  type: vless
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  servername: usr-6b09ce88-api-v3.alcors.net
-  path: /
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
 - name: 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   server: 193.176.84.35
   port: 9002
@@ -362,12 +295,6 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  server: 209.148.53.153
-  port: 8090
-  type: http
-  tls: true
-  skip-cert-verify: true
 - name: 🇺🇸美国-007 |1.0MB/s|TK-US|GPT⁺-US
   server: 138.199.35.198
   port: 9002
@@ -494,6 +421,48 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
+- name: 🇮🇹意大利
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰香港2
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼台湾2
+  server: a54ge.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼台湾3
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇮🇹意大利2
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼台湾
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
 - name: 🇹🇼台湾#2
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -501,18 +470,6 @@ proxies:
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇮🇹Italy
-  server: 57.131.27.21
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇩🇪@MTproxy22_v2ray
-  server: 185.176.204.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹意大利2#2
   server: 202.50.253.27
   port: 19999
@@ -533,34 +490,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
-- name: 🇭🇰台湾 2
-  server: 116.213.43.43
-  port: 11102
-  type: vless
-  tls: true
-  uuid: 530d31fc-2690-49e4-bfc9-3f991e145008
-  servername: www.apple.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0
-    short-id: "ed571d022f7bc3bf"
-  client-fingerprint: random
-  skip-cert-verify: true
-- name: 🇭🇰美国2
-  server: 116.213.43.43
-  port: 11105
-  type: vless
-  tls: true
-  uuid: 31d5b95e-aff2-4ffb-8160-b5ae941b46f6
-  servername: www.apple.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ghxoNrFX488_gXprrfDt-03Lkxj3YFqS2q-DDw-m6yE
-    short-id: "d9180a5730e950d2"
-  client-fingerprint: random
-  skip-cert-verify: true
 - name: 🇯🇵日本2#2
   server: v2jp.k1.ssnss.live
   port: 44184
@@ -598,12 +527,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧London, ENG, United Kingdom
-  server: 198.244.201.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇸United States
   server: 198.98.53.130
   port: 443
@@ -937,12 +860,6 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇬🇧GB-82.38.31.210-0058
   server: 82.38.31.210
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.184-6198
-  server: 82.38.31.184
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
@@ -1289,38 +1206,12 @@ proxies:
   type: http
   password: None
   tls: true
-- name: 🇭🇰香港 | HKG 2
-  server: 47.244.120.197
-  port: 36703
-  type: vmess
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /arki
-  udp: true
 - name: 🇬🇧GB-82.38.31.181-5584
   server: 82.38.31.181
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🇭🇰香港 | HKG #6'
-  server: 47.244.120.197
-  port: 23026
-  type: vmess
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
 - name: 🇫🇷https://github.com/*********-*...
   server: 62.210.70.191
   port: 24667
@@ -1722,20 +1613,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: 美国 CloudFlare节点 2#2
-  server: 172.67.141.182
-  port: 443
-  type: vless
-  tls: true
-  uuid: ce440dcf-e570-4a50-af37-bf588ee8a988
-  servername: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
-  alpn:
-  - http%2F1.1
-  network: ws
-  ws-opts:
-    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
 - name: 🇺🇸US-216.152.155.54-0568
   server: 216.152.155.54
   port: 443
@@ -2056,16 +1933,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱%%PNL-109.104.153.43-0213
-  server: 109.104.153.43
-  port: 33336
-  type: ssr
-  cipher: chacha20-ietf
-  password: dongtaiwang.com
-  protocol: auth_chain_a
-  obfs: tls1.2_ticket_auth
-  protocolparam: ''
-  obfsparam: ''
 - name: 🇦🇹AT-152.53.1.57-2864
   server: 152.53.1.57
   port: 8388
@@ -2171,18 +2038,6 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
-- name: '美国 | USA #5 2'
-  server: saas.sin.fan
-  port: 2096
-  type: vless
-  tls: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  servername: vp13.1145678.xyz
-  network: ws
-  ws-opts:
-    path: /index/content
-    headers:
-      Host: vp13.1145678.xyz
 - name: 🇨🇭瑞士 | CHE
   server: 208.69.78.33
   port: 443
@@ -2444,19 +2299,6 @@ proxies:
   obfs-password: HysteriaHowdy
   sni: sni-here.com
   skip-cert-verify: true
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
-  server: 139.162.27.96
-  port: 2096
-  type: vless
-  tls: true
-  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
-  servername: free-server.techsonic.dev
-  network: ws
-  ws-opts:
-    path: /free-server.techsonic.dev
-    headers:
-      Host: free-server.techsonic.dev
-  skip-cert-verify: false
 - name: 🇵🇱PL_1|3.1MB/s
   server: 151.115.54.133
   port: 443
@@ -2711,19 +2553,6 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
-- name: 🇭🇰香港 | HKG 3
-  server: 47.244.120.197
-  port: 23026
-  type: vmess
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /arki
-  udp: true
 - name: 美国 | USA 2
   server: 104.21.0.87
   port: 443
@@ -2927,20 +2756,6 @@ proxies:
     public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
     short-id: "42426c882c5fcd41"
   client-fingerprint: random
-- name: 🇸🇪英国 伦敦南岸大学
-  server: 136.148.208.221
-  port: 443
-  type: vless
-  tls: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  servername: 8a2e72t.nl20.h1clayd.shop
-  host: 8a2e72t.nl20.h1clayd.shop
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: "8d0d0679f42ffd98"
-  client-fingerprint: random
 - name: 爱沙尼亚 V2CROSS.COM
   server: 196.196.148.85
   port: 443
@@ -2953,34 +2768,6 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: "361d0dd59c70516f"
-  client-fingerprint: random
-- name: 🇩🇪美国 V2CROSS.COM
-  server: 8a2e72t.nl20.h1clayd.shop
-  port: 443
-  type: vless
-  tls: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  servername: 8a2e72t.nl20.h1clayd.shop
-  host: 8a2e72t.nl20.h1clayd.shop
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: "8d0d0679f42ffd98"
-  client-fingerprint: random
-- name: 爱沙尼亚 V2CROSS.COM#2
-  server: 196.196.148.76
-  port: 443
-  type: vless
-  tls: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  servername: 8a2e72t.nl20.h1clayd.shop
-  host: 8a2e72t.nl20.h1clayd.shop
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: "8d0d0679f42ffd98"
   client-fingerprint: random
 - name: 西班牙 V2CROSS.COM 2
   server: 196.245.52.187
@@ -3009,12 +2796,6 @@ proxies:
     public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
     short-id: "42426c882c5fcd41"
   client-fingerprint: random
-- name: 🇪🇸ES-5.188.181.201-5652
-  server: 5.188.181.201
-  port: 9025
-  type: ss
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
 - name: 🇺🇸⚙️75@oneclickvpnkeys
   server: 179.254.94.184
   port: 8443
@@ -3034,31 +2815,12 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: grpc-ru
-- name: '🇭🇰香港 | HKG #2'
-  server: 47.244.120.197
-  port: 44867
-  type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
 - name: 🇬🇧GB-141.98.101.178-0470
   server: 141.98.101.178
   port: 443
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-- name: 🇪🇸ES-5.188.181.201-0238
-  server: 5.188.181.201
-  port: 9005
-  type: ss
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
 - name: 🇷🇺英国 伦敦南岸大学 2
   server: 136.148.83.69
   port: 443
@@ -3121,12 +2883,6 @@ proxies:
   type: ss
   cipher: aes-256-cfb
   password: EXN3S3eQpjE7EJu8
-- name: 🇪🇸ES-5.188.181.201-5201
-  server: 5.188.181.201
-  port: 9001
-  type: ss
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
 - name: 🇬🇧GB-141.98.101.179-5297
   server: 141.98.101.179
   port: 443
@@ -3236,18 +2992,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
-- name: 🇷🇺RU-194.87.69.12-0425
-  server: 194.87.69.12
-  port: 18443
-  type: ss
-  cipher: aes-256-gcm
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-- name: 🇨🇦CA-51.222.200.165-0173
-  server: 51.222.200.165
-  port: 5000
-  type: ss
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
 - name: 🇺🇸US-15.204.247.244-0184
   server: 15.204.247.244
   port: 443
@@ -3262,18 +3006,6 @@ proxies:
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   sni: mother-earth.fyi
   skip-cert-verify: true
-- name: '[www.v2nodes.com] vless-SG-3...'
-  server: 104.18.35.86
-  port: 2083
-  type: vless
-  tls: true
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  servername: vlsovip.1d.mom
-  network: ws
-  ws-opts:
-    path: /fp=unsafefp=chromesecurity=tls
-    headers:
-      Host: vlsovip.1d.mom
 - name: 🇨🇦[www.v2nodes.com] ss-CA-1546...
   server: 51.222.155.113
   port: 5601
@@ -3303,12 +3035,6 @@ proxies:
   obfs: tls1.2_ticket_auth
   protocolparam: ''
   obfsparam: ''
-- name: 🇪🇸ES-5.188.181.201-0244
-  server: 5.188.181.201
-  port: 9054
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
 - name: 🇺🇸US-216.106.186.33-0173
   server: resources.findlocaljobnetworkandbuildcommunityconnections.com
   port: 443
@@ -3342,44 +3068,12 @@ proxies:
     public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
     short-id: "92aee92130b46fe2"
   client-fingerprint: random
-- name: 🇳🇱美国 Xerox 3
-  server: 13.141.36.63
-  port: 443
-  type: vless
-  tls: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  servername: 4935e4t.de25.h1clayd.click
-  host: 4935e4t.de25.h1clayd.click
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: "6976d670818644cc"
-  client-fingerprint: random
-- name: 🇺🇸US-216.105.168.18-5313
-  server: 216.105.168.18
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: hCCWOcIsK5wrFz4OX70rWf
 - name: 🇪🇸ES-5.188.181.201-0248#2
   server: 5.188.181.201
   port: 9011
   type: ss
   cipher: aes-256-cfb
   password: M3t2ZEQcMGRWBjRa
-- name: 美国 CloudFlare节点 2#3
-  server: www.speedtest.net
-  port: 443
-  type: vless
-  tls: true
-  uuid: 85550ebf-fd43-42dd-9801-bda528fea2fc
-  servername: wallweb5.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb5.pages.dev
 - name: 🇮🇳IN-152.67.8.205-5695
   server: 152.67.8.205
   port: 80
@@ -3392,62 +3086,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇫🇷FR-162.19.192.89-1674
-  server: 162.19.192.89
-  port: 16622
-  type: vmess
-  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-- name: 🇪🇸ES-5.188.181.201-0182
-  server: 5.188.181.201
-  port: 9041
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 塞舌尔 V2CROSS.COM 2 2
-  server: 196.240.125.12
-  port: 8443
-  type: vless
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  servername: api-v2-6b09ce88.vmagnum.win
-  host: api-v2-6b09ce88.vmagnum.win
-  path: /
-  flow: xtls-rprx-vision
-- name: 🇺🇸美国 V2CROSS.COM 3
-  server: asb.arlozhang.qzz.io
-  port: 34473
-  type: hysteria2
-  ports: 34473
-  password: d088405a-7e24-48c7-851d-5a4b48aa9e2e
-  sni: asb.arlozhang.qzz.io
-  skip-cert-verify: true
-- name: 🇺🇸US-142.171.48.179-1076
-  server: 142.171.48.179
-  port: 28167
-  type: vmess
-  uuid: c495c82b-dca0-42df-a91b-a53db34185b8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: gw.alicdn.com
-- name: 🇪🇸ES-85.155.226.232-0570
-  server: 85.155.226.232
-  port: 32
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
 - name: 🇪🇸ES-5.188.181.201-0246#2
   server: 5.188.181.201
   port: 9003
@@ -3474,44 +3112,49 @@ proxies:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: "c41e35299956dfb4"
   client-fingerprint: random
-- name: 🇷🇺俄罗斯 V2CROSS.COM
-  server: 82.202.139.118
-  port: 443
-  type: vless
-  tls: true
-  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
-  servername: fi2.stich.my
-  host: fi2.stich.my
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: "305321c34191f1f3"
-  client-fingerprint: random
+- name: 🇬🇧GB-82.38.31.191-0138
+  server: 82.38.31.191
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.193-0130
+  server: 82.38.31.193
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.192-0136
+  server: 82.38.31.192
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇪🇸ES-5.188.181.201-0251
+  server: 5.188.181.201
+  port: 9040
+  type: ss
+  cipher: aes-256-cfb
+  password: p9z5BVADH2YFs3MN
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 🇮🇹意大利
-  - 🇭🇰香港2
-  - 🇹🇼台湾2
-  - 🇹🇼台湾3
-  - 🇮🇹意大利2
-  - 🇭🇰香港3
-  - 🇹🇼台湾
-  - 🇺🇸美国3
+  - 🇩🇪@MTproxy22_v2ray
+  - 🇨🇭Zurich, ZH, Switzerland
+  - 🇨🇭Zurich, ZH, Switzerland 2
   - 🇩🇪Frankfurt am Main, HE, Germany
+  - 🇨🇦@VIPV2rayNGNP4
   - 🇨🇭@F1lterbreakerbot-7 | 🇨🇭
   - 🇺🇸@vpnbaZ
   - '🇦🇹Channel : @proxy_kafee'
+  - 🇮🇹Italy
   - 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
+  - 🇬🇧London, ENG, United Kingdom
   - 🇺🇸95@oneclickvpnkeys
   - 🇷🇺俄罗斯联邦-001
-  - 其他-002
-  - 🇰🇿哈萨克斯坦-001
-  - 🇰🇿哈萨克斯坦-002
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -3537,7 +3180,6 @@ proxy-groups:
   - 🇺🇸美国-003
   - 🇺🇸美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 🇺🇸美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-007 |1.0MB/s|TK-US|GPT⁺-US
   - 🇳🇱荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 🇳🇱荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
@@ -3555,21 +3197,22 @@ proxy-groups:
   - 🇺🇸美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
   - 🇳🇱荷兰-001 |2.5MB/s|GPT⁺-NL
+  - 🇮🇹意大利
+  - 🇭🇰香港2
+  - 🇹🇼台湾2
+  - 🇹🇼台湾3
+  - 🇮🇹意大利2
+  - 🇹🇼台湾
   - 🇹🇼台湾#2
-  - 🇮🇹Italy
-  - 🇩🇪@MTproxy22_v2ray
   - 🇮🇹意大利2#2
   - 🇭🇰香港3#2
   - 🇨🇦Canada
-  - 🇭🇰台湾 2
-  - 🇭🇰美国2
   - 🇯🇵日本2#2
   - 🇺🇸@ghand_sheken
   - '🇫🇷𝗷𝗼𝗶𝗻: @pstiiill'
   - 🇺🇸@ghand_sheken 2
   - 🇬🇧@FreakConfig
   - 🇬🇧@proxy_kafee 🚇
-  - 🇬🇧London, ENG, United Kingdom
   - 🇺🇸United States
   - 🇬🇧V2rayng_Fast
   - 🇬🇧[
@@ -3617,7 +3260,6 @@ proxy-groups:
   - 🇫🇷FR-62.210.124.146-0887
   - 🇬🇧GB-82.38.31.211-2012
   - 🇬🇧GB-82.38.31.210-0058
-  - 🇬🇧GB-82.38.31.184-6198
   - 🇬🇧GB-82.38.31.219-0100
   - 🇬🇧GB-82.38.31.179-0070
   - 🇬🇧GB-82.38.31.214-6280
@@ -3672,9 +3314,7 @@ proxy-groups:
   - 🇺🇸US_speednode_0133
   - 🇺🇸US_speednode_0134
   - 🇺🇸US_speednode_0140
-  - 🇭🇰香港 | HKG 2
   - 🇬🇧GB-82.38.31.181-5584
-  - '🇭🇰香港 | HKG #6'
   - 🇫🇷https://github.com/*********-*...
   - 🇬🇧[www.v2nodes.com] ss-AT-1595...
   - 🇳🇱NL_1|2.3MB/s
@@ -3728,7 +3368,6 @@ proxy-groups:
   - 🇫🇷FR_speednode_0009
   - 🇮🇪IE_speednode_0013
   - 🇳🇱NL_speednode_0022
-  - 美国 CloudFlare节点 2#2
   - 🇺🇸US-216.152.155.54-0568
   - 🇺🇸US-216.152.155.176-0538
   - 🇺🇸US-216.152.155.23-0540
@@ -3771,7 +3410,6 @@ proxy-groups:
   - 🇦🇪AE-151.241.19.29-2898
   - 🇦🇪AE-151.241.19.36-2897
   - 🇺🇸US-172.111.38.72-2912
-  - 🇳🇱%%PNL-109.104.153.43-0213
   - 🇦🇹AT-152.53.1.57-2864
   - 🇺🇸US-66.163.122.26-0160
   - '🇺🇸美国 | USA #17'
@@ -3785,7 +3423,6 @@ proxy-groups:
   - 🇫🇷FR_4|1.1MB/s
   - 🇱🇹LT_1|3.8MB/s
   - 🇺🇸US_21|1.8MB/s
-  - '美国 | USA #5 2'
   - 🇨🇭瑞士 | CHE
   - 🇺🇸US-84.20.27.183-2476
   - 🇺🇸US-172.111.36.123-2477
@@ -3827,7 +3464,6 @@ proxy-groups:
   - 🇺🇸[www.v2nodes.com] ss-US-1616...
   - 🇨🇦[www.v2nodes.com] trojan-CA-...
   - 🇳🇱91@oneclickvpnkeys
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
   - 🇵🇱PL_1|3.1MB/s
   - '🇰🇷[www.v2nodes.com] vless-JP-1... #3'
   - '🇩🇪荷兰 | NLD #1'
@@ -3858,7 +3494,6 @@ proxy-groups:
   - 🇮🇹IT_6|1.8MB/s
   - 🇸🇬SG_2|1.2MB/s
   - 🇩🇪DE_10|4.3MB/s
-  - 🇭🇰香港 | HKG 3
   - 美国 | USA 2
   - 🇺🇸美国 | USA 8
   - 塞舌尔 V2CROSS.COM
@@ -3884,18 +3519,12 @@ proxy-groups:
   - 🇺🇸US-173.244.56.9-0136
   - 🇨🇦CA-149.22.95.183-0144
   - 西班牙 V2CROSS.COM#2
-  - 🇸🇪英国 伦敦南岸大学
   - 爱沙尼亚 V2CROSS.COM
-  - 🇩🇪美国 V2CROSS.COM
-  - 爱沙尼亚 V2CROSS.COM#2
   - 西班牙 V2CROSS.COM 2
   - 爱沙尼亚 V2CROSS.COM#3
-  - 🇪🇸ES-5.188.181.201-5652
   - 🇺🇸⚙️75@oneclickvpnkeys
   - 🇷🇺[www.v2nodes.com] vless-RU-1...
-  - '🇭🇰香港 | HKG #2'
   - 🇬🇧GB-141.98.101.178-0470
-  - 🇪🇸ES-5.188.181.201-0238
   - 🇷🇺英国 伦敦南岸大学 2
   - 🇷🇺英国 伦敦南岸大学 2 2
   - 🇬🇧GB-141.98.101.182-5603
@@ -3904,7 +3533,6 @@ proxy-groups:
   - 🇦🇪DE_4|2.4MB/s
   - '🇭🇰香港 | HKG #3'
   - 🇪🇸ES-5.188.181.201-5196
-  - 🇪🇸ES-5.188.181.201-5201
   - 🇬🇧GB-141.98.101.179-5297
   - 🇦🇺AU-103.224.212.211-0046
   - 🇷🇺英国 伦敦南岸大学 3
@@ -3922,55 +3550,40 @@ proxy-groups:
   - 🇺🇸US-15.204.233.41-0151
   - 🇺🇸US-15.204.246.132-0150
   - 🇺🇸US-15.204.246.108-0149
-  - 🇷🇺RU-194.87.69.12-0425
-  - 🇨🇦CA-51.222.200.165-0173
   - 🇺🇸US-15.204.247.244-0184
   - 🇦🇪DE_7|2.8MB/s
-  - '[www.v2nodes.com] vless-SG-3...'
   - 🇨🇦[www.v2nodes.com] ss-CA-1546...
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
   - 🇺🇸US_25|3.2MB/s
   - 🇺🇸%'TLMNˌLKL
-  - 🇪🇸ES-5.188.181.201-0244
   - 🇺🇸US-216.106.186.33-0173
   - 🇳🇱美国 Xerox
   - 🇳🇱美国 Xerox 2
-  - 🇳🇱美国 Xerox 3
-  - 🇺🇸US-216.105.168.18-5313
   - 🇪🇸ES-5.188.181.201-0248#2
-  - 美国 CloudFlare节点 2#3
   - 🇮🇳IN-152.67.8.205-5695
-  - 🇫🇷FR-162.19.192.89-1674
-  - 🇪🇸ES-5.188.181.201-0182
-  - 塞舌尔 V2CROSS.COM 2 2
-  - 🇺🇸美国 V2CROSS.COM 3
-  - 🇺🇸US-142.171.48.179-1076
-  - 🇪🇸ES-85.155.226.232-0570
   - 🇪🇸ES-5.188.181.201-0246#2
   - 🇷🇺RU-130.49.189.158-0261
   - 🇦🇪伊朗 V2CROSS.COM
-  - 🇷🇺俄罗斯 V2CROSS.COM
+  - 🇬🇧GB-82.38.31.191-0138
+  - 🇬🇧GB-82.38.31.193-0130
+  - 🇬🇧GB-82.38.31.192-0136
+  - 🇪🇸ES-5.188.181.201-0251
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇮🇹意大利
-  - 🇭🇰香港2
-  - 🇹🇼台湾2
-  - 🇹🇼台湾3
-  - 🇮🇹意大利2
-  - 🇭🇰香港3
-  - 🇹🇼台湾
-  - 🇺🇸美国3
+  - 🇩🇪@MTproxy22_v2ray
+  - 🇨🇭Zurich, ZH, Switzerland
+  - 🇨🇭Zurich, ZH, Switzerland 2
   - 🇩🇪Frankfurt am Main, HE, Germany
+  - 🇨🇦@VIPV2rayNGNP4
   - 🇨🇭@F1lterbreakerbot-7 | 🇨🇭
   - 🇺🇸@vpnbaZ
   - '🇦🇹Channel : @proxy_kafee'
+  - 🇮🇹Italy
   - 🇩🇪𝙏𝙚𝙡𝙚𝙜𝙧𝙖𝙢⫸@𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞
+  - 🇬🇧London, ENG, United Kingdom
   - 🇺🇸95@oneclickvpnkeys
   - 🇷🇺俄罗斯联邦-001
-  - 其他-002
-  - 🇰🇿哈萨克斯坦-001
-  - 🇰🇿哈萨克斯坦-002
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -3996,7 +3609,6 @@ proxy-groups:
   - 🇺🇸美国-003
   - 🇺🇸美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 🇺🇸美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-007 |1.0MB/s|TK-US|GPT⁺-US
   - 🇳🇱荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 🇳🇱荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
@@ -4014,21 +3626,22 @@ proxy-groups:
   - 🇺🇸美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
   - 🇳🇱荷兰-001 |2.5MB/s|GPT⁺-NL
+  - 🇮🇹意大利
+  - 🇭🇰香港2
+  - 🇹🇼台湾2
+  - 🇹🇼台湾3
+  - 🇮🇹意大利2
+  - 🇹🇼台湾
   - 🇹🇼台湾#2
-  - 🇮🇹Italy
-  - 🇩🇪@MTproxy22_v2ray
   - 🇮🇹意大利2#2
   - 🇭🇰香港3#2
   - 🇨🇦Canada
-  - 🇭🇰台湾 2
-  - 🇭🇰美国2
   - 🇯🇵日本2#2
   - 🇺🇸@ghand_sheken
   - '🇫🇷𝗷𝗼𝗶𝗻: @pstiiill'
   - 🇺🇸@ghand_sheken 2
   - 🇬🇧@FreakConfig
   - 🇬🇧@proxy_kafee 🚇
-  - 🇬🇧London, ENG, United Kingdom
   - 🇺🇸United States
   - 🇬🇧V2rayng_Fast
   - 🇬🇧[
@@ -4076,7 +3689,6 @@ proxy-groups:
   - 🇫🇷FR-62.210.124.146-0887
   - 🇬🇧GB-82.38.31.211-2012
   - 🇬🇧GB-82.38.31.210-0058
-  - 🇬🇧GB-82.38.31.184-6198
   - 🇬🇧GB-82.38.31.219-0100
   - 🇬🇧GB-82.38.31.179-0070
   - 🇬🇧GB-82.38.31.214-6280
@@ -4131,9 +3743,7 @@ proxy-groups:
   - 🇺🇸US_speednode_0133
   - 🇺🇸US_speednode_0134
   - 🇺🇸US_speednode_0140
-  - 🇭🇰香港 | HKG 2
   - 🇬🇧GB-82.38.31.181-5584
-  - '🇭🇰香港 | HKG #6'
   - 🇫🇷https://github.com/*********-*...
   - 🇬🇧[www.v2nodes.com] ss-AT-1595...
   - 🇳🇱NL_1|2.3MB/s
@@ -4187,7 +3797,6 @@ proxy-groups:
   - 🇫🇷FR_speednode_0009
   - 🇮🇪IE_speednode_0013
   - 🇳🇱NL_speednode_0022
-  - 美国 CloudFlare节点 2#2
   - 🇺🇸US-216.152.155.54-0568
   - 🇺🇸US-216.152.155.176-0538
   - 🇺🇸US-216.152.155.23-0540
@@ -4230,7 +3839,6 @@ proxy-groups:
   - 🇦🇪AE-151.241.19.29-2898
   - 🇦🇪AE-151.241.19.36-2897
   - 🇺🇸US-172.111.38.72-2912
-  - 🇳🇱%%PNL-109.104.153.43-0213
   - 🇦🇹AT-152.53.1.57-2864
   - 🇺🇸US-66.163.122.26-0160
   - '🇺🇸美国 | USA #17'
@@ -4244,7 +3852,6 @@ proxy-groups:
   - 🇫🇷FR_4|1.1MB/s
   - 🇱🇹LT_1|3.8MB/s
   - 🇺🇸US_21|1.8MB/s
-  - '美国 | USA #5 2'
   - 🇨🇭瑞士 | CHE
   - 🇺🇸US-84.20.27.183-2476
   - 🇺🇸US-172.111.36.123-2477
@@ -4286,7 +3893,6 @@ proxy-groups:
   - 🇺🇸[www.v2nodes.com] ss-US-1616...
   - 🇨🇦[www.v2nodes.com] trojan-CA-...
   - 🇳🇱91@oneclickvpnkeys
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
   - 🇵🇱PL_1|3.1MB/s
   - '🇰🇷[www.v2nodes.com] vless-JP-1... #3'
   - '🇩🇪荷兰 | NLD #1'
@@ -4317,7 +3923,6 @@ proxy-groups:
   - 🇮🇹IT_6|1.8MB/s
   - 🇸🇬SG_2|1.2MB/s
   - 🇩🇪DE_10|4.3MB/s
-  - 🇭🇰香港 | HKG 3
   - 美国 | USA 2
   - 🇺🇸美国 | USA 8
   - 塞舌尔 V2CROSS.COM
@@ -4343,18 +3948,12 @@ proxy-groups:
   - 🇺🇸US-173.244.56.9-0136
   - 🇨🇦CA-149.22.95.183-0144
   - 西班牙 V2CROSS.COM#2
-  - 🇸🇪英国 伦敦南岸大学
   - 爱沙尼亚 V2CROSS.COM
-  - 🇩🇪美国 V2CROSS.COM
-  - 爱沙尼亚 V2CROSS.COM#2
   - 西班牙 V2CROSS.COM 2
   - 爱沙尼亚 V2CROSS.COM#3
-  - 🇪🇸ES-5.188.181.201-5652
   - 🇺🇸⚙️75@oneclickvpnkeys
   - 🇷🇺[www.v2nodes.com] vless-RU-1...
-  - '🇭🇰香港 | HKG #2'
   - 🇬🇧GB-141.98.101.178-0470
-  - 🇪🇸ES-5.188.181.201-0238
   - 🇷🇺英国 伦敦南岸大学 2
   - 🇷🇺英国 伦敦南岸大学 2 2
   - 🇬🇧GB-141.98.101.182-5603
@@ -4363,7 +3962,6 @@ proxy-groups:
   - 🇦🇪DE_4|2.4MB/s
   - '🇭🇰香港 | HKG #3'
   - 🇪🇸ES-5.188.181.201-5196
-  - 🇪🇸ES-5.188.181.201-5201
   - 🇬🇧GB-141.98.101.179-5297
   - 🇦🇺AU-103.224.212.211-0046
   - 🇷🇺英国 伦敦南岸大学 3
@@ -4381,34 +3979,24 @@ proxy-groups:
   - 🇺🇸US-15.204.233.41-0151
   - 🇺🇸US-15.204.246.132-0150
   - 🇺🇸US-15.204.246.108-0149
-  - 🇷🇺RU-194.87.69.12-0425
-  - 🇨🇦CA-51.222.200.165-0173
   - 🇺🇸US-15.204.247.244-0184
   - 🇦🇪DE_7|2.8MB/s
-  - '[www.v2nodes.com] vless-SG-3...'
   - 🇨🇦[www.v2nodes.com] ss-CA-1546...
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
   - 🇺🇸US_25|3.2MB/s
   - 🇺🇸%'TLMNˌLKL
-  - 🇪🇸ES-5.188.181.201-0244
   - 🇺🇸US-216.106.186.33-0173
   - 🇳🇱美国 Xerox
   - 🇳🇱美国 Xerox 2
-  - 🇳🇱美国 Xerox 3
-  - 🇺🇸US-216.105.168.18-5313
   - 🇪🇸ES-5.188.181.201-0248#2
-  - 美国 CloudFlare节点 2#3
   - 🇮🇳IN-152.67.8.205-5695
-  - 🇫🇷FR-162.19.192.89-1674
-  - 🇪🇸ES-5.188.181.201-0182
-  - 塞舌尔 V2CROSS.COM 2 2
-  - 🇺🇸美国 V2CROSS.COM 3
-  - 🇺🇸US-142.171.48.179-1076
-  - 🇪🇸ES-85.155.226.232-0570
   - 🇪🇸ES-5.188.181.201-0246#2
   - 🇷🇺RU-130.49.189.158-0261
   - 🇦🇪伊朗 V2CROSS.COM
-  - 🇷🇺俄罗斯 V2CROSS.COM
+  - 🇬🇧GB-82.38.31.191-0138
+  - 🇬🇧GB-82.38.31.193-0130
+  - 🇬🇧GB-82.38.31.192-0136
+  - 🇪🇸ES-5.188.181.201-0251
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
