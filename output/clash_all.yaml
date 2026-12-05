@@ -18,19 +18,37 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- name: 俄罗斯联邦-001
+- name: 其他-001
   type: vless
-  network: grpc
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  server: 201.51.12.98
-  servername: vps3.nemnogogo.com
+  network: ws
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  server: 104.26.14.111
+  servername: cj1-e06.pages.dev
   port: 443
+  skip-cert-verify: false
   tls: true
   udp: true
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  client-fingerprint: firefox
+  tfo: false
+  ws-opts:
+    headers:
+      Host: cj1-e06.pages.dev
+    path: /fp=chrome
+  client-fingerprint: chrome
+- name: 其他-002
+  type: vless
+  network: ws
+  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
+  server: 104.19.52.70
+  servername: edge-fef90023.pages.dev
+  port: 8443
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: edge-fef90023.pages.dev
+    path: /fp=chrome
 - name: 罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   type: http
   server: 193.176.84.35
@@ -375,7 +393,8 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 俄罗斯联邦-001
+  - 其他-001
+  - 其他-002
   - 罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 罗马尼亚-003 |1.4MB/s
@@ -422,7 +441,8 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - 俄罗斯联邦-001
+  - 其他-001
+  - 其他-002
   - 罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 罗马尼亚-003 |1.4MB/s
