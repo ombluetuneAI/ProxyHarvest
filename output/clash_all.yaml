@@ -348,15 +348,6 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 韩国 016
-  type: vmess
-  network: tcp
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
 - name: 拉脱维亚-001 |2.0MB/s|TK-LV|GPT⁺-LV|GM-LV
   type: http
   server: 185.219.159.16
@@ -432,7 +423,6 @@ proxy-groups:
   - 美国 718
   - 美国 720
   - 美国 723
-  - 韩国 016
   - 拉脱维亚-001 |2.0MB/s|TK-LV|GPT⁺-LV|GM-LV
   - 美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
@@ -480,7 +470,6 @@ proxy-groups:
   - 美国 718
   - 美国 720
   - 美国 723
-  - 韩国 016
   - 拉脱维亚-001 |2.0MB/s|TK-LV|GPT⁺-LV|GM-LV
   - 美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
