@@ -18,13 +18,6 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- name: 🇮🇹意大利
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇭🇰香港2
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -46,13 +39,6 @@ proxies:
   password: 2902c46c8493
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇮🇹意大利2
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇹🇼台湾
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
@@ -60,6 +46,20 @@ proxies:
   password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
+- name: 🇳🇱@MTproxy22_v2ray 6
+  server: 94.228.222.89
+  port: 443
+  type: vless
+  tls: true
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  servername: key-master-saver.com
+  host: key-master-saver.com
+  path: /
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: "1c3e8241a8743df9"
+  client-fingerprint: random
 - name: 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   server: 193.176.84.35
   port: 9002
@@ -302,6 +302,20 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
+- name: 🇮🇹意大利
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹意大利2
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇼台湾#2
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -336,19 +350,19 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹@FarazV2ray
+- name: 🇮🇹@FarazV2ray 3
   server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹@FarazV2ray 2
+- name: 🇮🇹@FarazV2ray 2 2
   server: 202.50.253.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹@FarazV2ray 3
+- name: 🇮🇹@FarazV2ray 3 2
   server: 202.50.253.36
   port: 19999
   type: ss
@@ -556,12 +570,6 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
-- name: 🇮🇪IE_2|1.3MB/s
-  server: 18.200.158.139
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
 - name: 🇫🇷FR_2|3.2MB/s
   server: 87.98.174.157
   port: 6103
@@ -631,6 +639,12 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
+- name: 🇺🇸US_10|1.1MB/s
+  server: 104.168.249.36
+  port: 1080
+  type: socks5
+  username: test123
+  password: test123
 - name: 🇺🇸US_13|1.7MB/s
   server: 138.199.35.212
   port: 9002
@@ -645,6 +659,14 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇺197970 | ⚡️Telegram - t.me/S...
+  server: 103.88.243.142
+  port: 11592
+  type: hysteria2
+  ports: 11592
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 - name: '🇮🇹意大利 | ITA #1'
   server: 202.50.253.99
   port: 19999
@@ -658,12 +680,6 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: 🇩🇪DE_8|3.6MB/s
-  server: 87.106.223.158
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
 - name: 🇺🇸US_15|4.2MB/s
   server: 129.153.93.183
   port: 443
@@ -673,12 +689,6 @@ proxies:
 - name: 🇫🇷FR_speednode_0009
   server: 83.206.1.225
   port: 8090
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: 🇮🇪IE_speednode_0013
-  server: 34.249.214.108
-  port: 443
   type: http
   tls: true
   skip-cert-verify: true
@@ -759,6 +769,14 @@ proxies:
   sni: blog.healthcarejobshubenhancemedicalprofessionalskillstoday.com
   skip-cert-verify: true
   udp: true
+- name: 🇷🇺202915 | ⚡️Telegram - t.me/S...
+  server: 103.88.243.142
+  port: 11592
+  type: hysteria2
+  ports: 11592
+  password: 41edb44c8e
+  sni: 103.88.243.142
+  skip-cert-verify: true
 - name: '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   server: 216.152.155.158
   port: 443
@@ -819,6 +837,12 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
+- name: 🇺🇸US-167.88.61.198-0573
+  server: 167.88.61.198
+  port: 443
+  type: trojan
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: cdn.browseseniorrolesandenhanceyourcareertoday.com
 - name: 🇺🇸US-167.88.61.52-3130
   server: 167.88.61.52
   port: 443
@@ -913,6 +937,14 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
+- name: 🇨🇭瑞士 | CHE
+  server: 208.69.78.33
+  port: 443
+  type: trojan
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: courses.yourultimateprofessionalcareerhub.com
+  skip-cert-verify: true
+  udp: true
 - name: 🇺🇸US-167.88.61.175-1386
   server: 167.88.61.175
   port: 443
@@ -1079,13 +1111,6 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: '🇹🇼[www.v2nodes.com] trojan-CH-... #1'
-  server: t2w2t2w2.bpca2026.top
-  port: 443
-  type: trojan
-  password: b7795ce8-3863-4292-adfc-9c0a7b847774
-  sni: t2w2t2w2.bpca2026.top
-  skip-cert-verify: true
 - name: 🇺🇸US_10|3.6MB/s|R002-260618
   server: 138.199.35.214
   port: 9002
@@ -1102,6 +1127,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: 🇭🇰HK_1|1.1MB/s
+  server: 2.26.204.46
+  port: 31003
+  type: socks5
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
 - name: 🇮🇹IT_6|1.8MB/s
   server: 69.16.157.244
   port: 1080
@@ -1133,14 +1164,6 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: "361d0dd59c70516f"
   client-fingerprint: random
-- name: '🇭🇰香港 | HKG #3'
-  server: 23.141.172.229
-  port: 50541
-  type: hysteria2
-  ports: 50541
-  password: ePPsH1bMFD
-  sni: is1-ssl.mzstatic.com
-  skip-cert-verify: true
 - name: 🇦🇺AU-103.224.212.211-0046
   server: 31.72img.xyz
   port: 443
@@ -1164,6 +1187,13 @@ proxies:
   type: trojan
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: cdn.searchnationwidecareerchangehelperandguidancetoday.com
+- name: 🇺🇸US_25|3.2MB/s
+  server: 66.163.114.114
+  port: 443
+  type: trojan
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: learn.findconnectwithemployersandbuildprofessionalnetwork.com
+  skip-cert-verify: false
 - name: 🇺🇸%'TLMNˌLKL
   server: ssr2.762988.xyz
   port: 33336
@@ -1180,47 +1210,48 @@ proxies:
   type: trojan
   password: f0eb8c92ce8946aaba856569cff1a16b
   sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
-- name: 🇦🇪伊朗 V2CROSS.COM
-  server: 217.60.57.76
-  port: 8443
-  type: vless
-  tls: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  servername: glyphs.larchstatic.com
-  host: glyphs.larchstatic.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: "c41e35299956dfb4"
-  client-fingerprint: random
-- name: 🇦🇪伊朗 V2CROSS.COM#2
-  server: 31.58.212.76
-  port: 8443
-  type: vless
-  tls: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  servername: frames.larchstatic.com
-  host: frames.larchstatic.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: "8c5d1aac44870976"
-  client-fingerprint: random
-- name: 🇮🇪爱尔兰 V2CROSS.COM
-  server: 83.141.73.90
+- name: 塞舌尔 V2CROSS.COM
+  server: 196.242.3.9
   port: 443
   type: vless
   tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  servername: e293c7t.us6.h1clayd.click
-  host: e293c7t.us6.h1clayd.click
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  servername: c12d96t.es7.h1clayd.click
+  host: c12d96t.es7.h1clayd.click
+  path: /
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: "81aa48dc17a132ee"
+  client-fingerprint: random
+- name: 🇩🇪US-157.254.38.210-2467
+  server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+- name: 塞舌尔 V2CROSS.COM#2
+  server: nl.alpheratzz.org
+  port: 8443
+  type: vless
+  tls: true
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  servername: api-v1-6b10251e.vmagnum.win
+  host: api-v1-6b10251e.vmagnum.win
+  path: /
+  flow: xtls-rprx-vision
+- name: 🇸🇪瑞典 V2CROSS.COM
+  server: 94.185.83.38
+  port: 443
+  type: vless
+  tls: true
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  servername: key-master-saver.com
+  host: key-master-saver.com
   path: /
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: "449f801b009f33f4"
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: "1c3e8241a8743df9"
   client-fingerprint: random
 proxy-groups:
 - name: 🚀 节点选择
@@ -1228,12 +1259,11 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 🇮🇹意大利
   - 🇭🇰香港2
   - 🇹🇼台湾2
   - 🇹🇼台湾3
-  - 🇮🇹意大利2
   - 🇹🇼台湾
+  - 🇳🇱@MTproxy22_v2ray 6
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -1270,14 +1300,16 @@ proxy-groups:
   - 🇺🇸美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
   - 🇳🇱荷兰-001 |2.5MB/s|GPT⁺-NL
+  - 🇮🇹意大利
+  - 🇮🇹意大利2
   - 🇹🇼台湾#2
   - 🇮🇹意大利2#2
   - 🇭🇰香港3#2
   - 🇯🇵日本2#2
   - '🇮🇹Channel : @Daily_Configs 4'
-  - 🇮🇹@FarazV2ray
-  - 🇮🇹@FarazV2ray 2
   - 🇮🇹@FarazV2ray 3
+  - 🇮🇹@FarazV2ray 2 2
+  - 🇮🇹@FarazV2ray 3 2
   - 🇮🇹@FarazV2ray 4
   - '🇳🇱Channel : @Daily_Configs 2#2'
   - 🇺🇸US_8|2.5MB/s
@@ -1308,7 +1340,6 @@ proxy-groups:
   - 🇺🇸US_12|2.8MB/s
   - 🇺🇸US_14|2.2MB/s
   - 🇫🇷FR_1|1.6MB/s
-  - 🇮🇪IE_2|1.3MB/s
   - 🇫🇷FR_2|3.2MB/s
   - 🇺🇸US_15|1.5MB/s
   - 🇷🇴RO_3|1.8MB/s
@@ -1320,14 +1351,14 @@ proxy-groups:
   - 🇳🇱NL_6|4.6MB/s
   - 🇺🇸US_5|3.1MB/s
   - 🇷🇴RO_9|2.6MB/s
+  - 🇺🇸US_10|1.1MB/s
   - 🇺🇸US_13|1.7MB/s
   - '🇮🇹意大利 | ITA #2'
+  - 🇷🇺197970 | ⚡️Telegram - t.me/S...
   - '🇮🇹意大利 | ITA #1'
   - 🇩🇪DE_5|1.4MB/s
-  - 🇩🇪DE_8|3.6MB/s
   - 🇺🇸US_15|4.2MB/s
   - 🇫🇷FR_speednode_0009
-  - 🇮🇪IE_speednode_0013
   - 🇳🇱NL_speednode_0022
   - 🇺🇸US-216.152.155.54-0568
   - 🇺🇸US-216.152.155.176-0538
@@ -1340,6 +1371,7 @@ proxy-groups:
   - 🇮🇩ID_1|1.2MB/s
   - 🇧🇷BR_1|2.7MB/s
   - '🇺🇸美国 | USA #2 2'
+  - 🇷🇺202915 | ⚡️Telegram - t.me/S...
   - '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #11'
   - 🇨🇦CA-216.152.147.48-3164
@@ -1348,6 +1380,7 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] trojan-US-... #5'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #13'
   - 🇺🇸US_19|1.9MB/s
+  - 🇺🇸US-167.88.61.198-0573
   - 🇺🇸US-167.88.61.52-3130
   - 🇨🇦CA-216.152.147.79-0148
   - 🇺🇸_US_美国_IPV4 (3)
@@ -1360,6 +1393,7 @@ proxy-groups:
   - 🇫🇷FR_4|1.1MB/s
   - 🇱🇹LT_1|3.8MB/s
   - 🇺🇸US_21|1.8MB/s
+  - 🇨🇭瑞士 | CHE
   - 🇺🇸US-167.88.61.175-1386
   - 🇨🇦CA-216.152.147.93-0542
   - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
@@ -1379,32 +1413,32 @@ proxy-groups:
   - ❓Other_2|1.8MB/s
   - CN_5|1.3MB/s
   - 机场推荐:dafei.de 美国 89_IPV4
-  - '🇹🇼[www.v2nodes.com] trojan-CH-... #1'
   - 🇺🇸US_10|3.6MB/s|R002-260618
   - 🇳🇱NL_10|2.4MB/s
+  - 🇭🇰HK_1|1.1MB/s
   - 🇮🇹IT_6|1.8MB/s
   - 🇩🇪DE_10|4.3MB/s
   - 🇨🇦CA-216.152.147.85-0604
   - 爱沙尼亚 V2CROSS.COM
-  - '🇭🇰香港 | HKG #3'
   - 🇦🇺AU-103.224.212.211-0046
   - 🇺🇸US-66.163.114.106-2361
   - 🇺🇸US-66.163.114.166-2362
   - 🇺🇸US-66.163.122.25-0457
+  - 🇺🇸US_25|3.2MB/s
   - 🇺🇸%'TLMNˌLKL
   - 🇺🇸US-216.106.186.33-0173
-  - 🇦🇪伊朗 V2CROSS.COM
-  - 🇦🇪伊朗 V2CROSS.COM#2
-  - 🇮🇪爱尔兰 V2CROSS.COM
+  - 塞舌尔 V2CROSS.COM
+  - 🇩🇪US-157.254.38.210-2467
+  - 塞舌尔 V2CROSS.COM#2
+  - 🇸🇪瑞典 V2CROSS.COM
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇮🇹意大利
   - 🇭🇰香港2
   - 🇹🇼台湾2
   - 🇹🇼台湾3
-  - 🇮🇹意大利2
   - 🇹🇼台湾
+  - 🇳🇱@MTproxy22_v2ray 6
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -1441,14 +1475,16 @@ proxy-groups:
   - 🇺🇸美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
   - 🇳🇱荷兰-001 |2.5MB/s|GPT⁺-NL
+  - 🇮🇹意大利
+  - 🇮🇹意大利2
   - 🇹🇼台湾#2
   - 🇮🇹意大利2#2
   - 🇭🇰香港3#2
   - 🇯🇵日本2#2
   - '🇮🇹Channel : @Daily_Configs 4'
-  - 🇮🇹@FarazV2ray
-  - 🇮🇹@FarazV2ray 2
   - 🇮🇹@FarazV2ray 3
+  - 🇮🇹@FarazV2ray 2 2
+  - 🇮🇹@FarazV2ray 3 2
   - 🇮🇹@FarazV2ray 4
   - '🇳🇱Channel : @Daily_Configs 2#2'
   - 🇺🇸US_8|2.5MB/s
@@ -1479,7 +1515,6 @@ proxy-groups:
   - 🇺🇸US_12|2.8MB/s
   - 🇺🇸US_14|2.2MB/s
   - 🇫🇷FR_1|1.6MB/s
-  - 🇮🇪IE_2|1.3MB/s
   - 🇫🇷FR_2|3.2MB/s
   - 🇺🇸US_15|1.5MB/s
   - 🇷🇴RO_3|1.8MB/s
@@ -1491,14 +1526,14 @@ proxy-groups:
   - 🇳🇱NL_6|4.6MB/s
   - 🇺🇸US_5|3.1MB/s
   - 🇷🇴RO_9|2.6MB/s
+  - 🇺🇸US_10|1.1MB/s
   - 🇺🇸US_13|1.7MB/s
   - '🇮🇹意大利 | ITA #2'
+  - 🇷🇺197970 | ⚡️Telegram - t.me/S...
   - '🇮🇹意大利 | ITA #1'
   - 🇩🇪DE_5|1.4MB/s
-  - 🇩🇪DE_8|3.6MB/s
   - 🇺🇸US_15|4.2MB/s
   - 🇫🇷FR_speednode_0009
-  - 🇮🇪IE_speednode_0013
   - 🇳🇱NL_speednode_0022
   - 🇺🇸US-216.152.155.54-0568
   - 🇺🇸US-216.152.155.176-0538
@@ -1511,6 +1546,7 @@ proxy-groups:
   - 🇮🇩ID_1|1.2MB/s
   - 🇧🇷BR_1|2.7MB/s
   - '🇺🇸美国 | USA #2 2'
+  - 🇷🇺202915 | ⚡️Telegram - t.me/S...
   - '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #11'
   - 🇨🇦CA-216.152.147.48-3164
@@ -1519,6 +1555,7 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] trojan-US-... #5'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #13'
   - 🇺🇸US_19|1.9MB/s
+  - 🇺🇸US-167.88.61.198-0573
   - 🇺🇸US-167.88.61.52-3130
   - 🇨🇦CA-216.152.147.79-0148
   - 🇺🇸_US_美国_IPV4 (3)
@@ -1531,6 +1568,7 @@ proxy-groups:
   - 🇫🇷FR_4|1.1MB/s
   - 🇱🇹LT_1|3.8MB/s
   - 🇺🇸US_21|1.8MB/s
+  - 🇨🇭瑞士 | CHE
   - 🇺🇸US-167.88.61.175-1386
   - 🇨🇦CA-216.152.147.93-0542
   - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
@@ -1550,23 +1588,24 @@ proxy-groups:
   - ❓Other_2|1.8MB/s
   - CN_5|1.3MB/s
   - 机场推荐:dafei.de 美国 89_IPV4
-  - '🇹🇼[www.v2nodes.com] trojan-CH-... #1'
   - 🇺🇸US_10|3.6MB/s|R002-260618
   - 🇳🇱NL_10|2.4MB/s
+  - 🇭🇰HK_1|1.1MB/s
   - 🇮🇹IT_6|1.8MB/s
   - 🇩🇪DE_10|4.3MB/s
   - 🇨🇦CA-216.152.147.85-0604
   - 爱沙尼亚 V2CROSS.COM
-  - '🇭🇰香港 | HKG #3'
   - 🇦🇺AU-103.224.212.211-0046
   - 🇺🇸US-66.163.114.106-2361
   - 🇺🇸US-66.163.114.166-2362
   - 🇺🇸US-66.163.122.25-0457
+  - 🇺🇸US_25|3.2MB/s
   - 🇺🇸%'TLMNˌLKL
   - 🇺🇸US-216.106.186.33-0173
-  - 🇦🇪伊朗 V2CROSS.COM
-  - 🇦🇪伊朗 V2CROSS.COM#2
-  - 🇮🇪爱尔兰 V2CROSS.COM
+  - 塞舌尔 V2CROSS.COM
+  - 🇩🇪US-157.254.38.210-2467
+  - 塞舌尔 V2CROSS.COM#2
+  - 🇸🇪瑞典 V2CROSS.COM
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
