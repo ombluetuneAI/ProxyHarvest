@@ -32,33 +32,13 @@ proxies:
   password: 0324fbc29561
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇹🇼台湾
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
+- name: 🇹🇼台湾3
+  server: er8u54dh.df6h451rh.xin
   port: 443
   type: anytls
-  password: 0324fbc29561
+  password: 2902c46c8493
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇩🇪德国
-  server: de004.fjolskylduoryggisverndar.com
-  port: 443
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-- name: 其他-002
-  server: 104.19.52.70
-  port: 8443
-  type: vless
-  tls: true
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  servername: edge-fef90023.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: edge-fef90023.pages.dev
-  skip-cert-verify: false
 - name: 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   server: 193.176.84.35
   port: 9002
@@ -301,15 +281,6 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
-- name: '🇫🇮سرور رایگان و پرسرعت: v2rayvpno@ 2'
-  server: 46.62.152.237
-  port: 8009
-  type: vless
-  tls: true
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  servername: hy.cksurge.ir
-  host: hy.cksurge.ir
-  path: /
 - name: 🇮🇹意大利
   server: 202.50.253.63
   port: 19999
@@ -614,12 +585,6 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
-- name: 🇷🇺RU_1|3.2MB/s
-  server: 46.29.166.134
-  port: 1446
-  type: http
-  tls: true
-  skip-cert-verify: true
 - name: 🇸🇬SG_2|1.3MB/s
   server: 156.146.56.97
   port: 443
@@ -661,12 +626,32 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: 美国 CloudFlare节点 3
+  server: 104.16.111.102
+  port: 443
+  type: vless
+  tls: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: '🇮🇹意大利 | ITA #2'
   server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇺197970 | ⚡️Telegram - t.me/S...
+  server: 103.88.243.142
+  port: 11592
+  type: hysteria2
+  ports: 11592
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 - name: '🇮🇹意大利 | ITA #1'
   server: 202.50.253.99
   port: 19999
@@ -769,6 +754,14 @@ proxies:
   sni: blog.healthcarejobshubenhancemedicalprofessionalskillstoday.com
   skip-cert-verify: true
   udp: true
+- name: 🇷🇺202915 | ⚡️Telegram - t.me/S...
+  server: 103.88.243.142
+  port: 11592
+  type: hysteria2
+  ports: 11592
+  password: 41edb44c8e
+  sni: 103.88.243.142
+  skip-cert-verify: true
 - name: '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   server: 216.152.155.158
   port: 443
@@ -829,31 +822,6 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: US_23|2.2MB/s
-  server: 162.159.192.7
-  port: 4500
-  type: wireguard
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  private-key: 2DpN1E4RZmiBm7x2vlr6vFcIkjixfcTYZtGMlKYPZEM=
-  ip: 172.16.0.2/32
-  mtu: 1280
-  udp: true
-- name: 美国 | USA 12
-  server: cf.0sm.com
-  port: 443
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  udp: true
 - name: 🇺🇸US-167.88.61.198-0573
   server: 167.88.61.198
   port: 443
@@ -914,18 +882,6 @@ proxies:
   sni: api.browseseniorrolesandenhanceyourcareertoday.com
   skip-cert-verify: true
   udp: true
-- name: '[www.v2nodes.com] vless-JP-1... #4'
-  server: 104.17.210.74
-  port: 443
-  type: vless
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - name: '🇨🇦[www.v2nodes.com] trojan-CA-... #1'
   server: 216.152.147.74
   port: 443
@@ -986,13 +942,6 @@ proxies:
   type: trojan
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: connectingpeoplewithgreatjobs.com
-- name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
 - name: DE_4|2.1MB/s
   server: 172.64.69.89
   port: 443
@@ -1054,16 +1003,6 @@ proxies:
   ip: 172.16.0.2/32
   ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
   mtu: 1280
-  udp: true
-- name: ❓Other_2|2.4MB/s
-  server: 8.6.112.30
-  port: 1014
-  type: wireguard
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  private-key: eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=
-  ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8af2:447b:a9b9:b420:ebff/128
-  mtu: 1420
   udp: true
 - name: _US_美国_IPV4#2
   server: 104.18.42.163
@@ -1156,6 +1095,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: 🇭🇰HK_1|1.1MB/s
+  server: 2.26.204.46
+  port: 31003
+  type: socks5
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
 - name: 🇮🇹IT_6|1.8MB/s
   server: 69.16.157.244
   port: 1080
@@ -1174,13 +1119,6 @@ proxies:
   type: trojan
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: cdn.connectingpeoplewithgreatjobs.com
-- name: 🇷🇺216296 | ⚡️Telegram - t.me/L...
-  server: 103.88.243.142
-  port: 11592
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124
-  skip-cert-verify: true
 - name: 爱沙尼亚 V2CROSS.COM
   server: 196.196.148.85
   port: 443
@@ -1240,25 +1178,6 @@ proxies:
   type: trojan
   password: f0eb8c92ce8946aaba856569cff1a16b
   sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
-- name: 🇺🇸US-157.254.38.210-2467
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-- name: RELAY-141.193.213.21-1770
-  server: 141.193.213.21
-  port: 8443
-  type: vmess
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
 - name: 爱沙尼亚 V2CROSS.COM#2
   server: 196.196.148.227
   port: 443
@@ -1294,9 +1213,7 @@ proxy-groups:
   - DIRECT
   - 🇭🇰香港2
   - 🇹🇼台湾2
-  - 🇹🇼台湾
-  - 🇩🇪德国
-  - 其他-002
+  - 🇹🇼台湾3
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -1333,7 +1250,6 @@ proxy-groups:
   - 🇺🇸美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
   - 🇳🇱荷兰-001 |2.5MB/s|GPT⁺-NL
-  - '🇫🇮سرور رایگان و پرسرعت: v2rayvpno@ 2'
   - 🇮🇹意大利
   - 🇮🇹意大利2
   - 🇹🇼台湾#2
@@ -1380,14 +1296,15 @@ proxy-groups:
   - 🇩🇪DE_6|2.7MB/s
   - 🇩🇪DE_8|3.8MB/s
   - 🇳🇱NL_12|2.2MB/s
-  - 🇷🇺RU_1|3.2MB/s
   - 🇸🇬SG_2|1.3MB/s
   - 🇳🇱NL_6|4.6MB/s
   - 🇺🇸US_5|3.1MB/s
   - 🇷🇴RO_9|2.6MB/s
   - 🇺🇸US_10|1.1MB/s
   - 🇺🇸US_13|1.7MB/s
+  - 美国 CloudFlare节点 3
   - '🇮🇹意大利 | ITA #2'
+  - 🇷🇺197970 | ⚡️Telegram - t.me/S...
   - '🇮🇹意大利 | ITA #1'
   - 🇩🇪DE_5|1.4MB/s
   - 🇺🇸US_15|4.2MB/s
@@ -1404,6 +1321,7 @@ proxy-groups:
   - 🇮🇩ID_1|1.2MB/s
   - 🇧🇷BR_1|2.7MB/s
   - '🇺🇸美国 | USA #2 2'
+  - 🇷🇺202915 | ⚡️Telegram - t.me/S...
   - '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #11'
   - 🇨🇦CA-216.152.147.48-3164
@@ -1412,8 +1330,6 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] trojan-US-... #5'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #13'
   - 🇺🇸US_19|1.9MB/s
-  - US_23|2.2MB/s
-  - 美国 | USA 12
   - 🇺🇸US-167.88.61.198-0573
   - 🇺🇸US-167.88.61.52-3130
   - 🇨🇦CA-216.152.147.79-0148
@@ -1421,7 +1337,6 @@ proxy-groups:
   - 🇫🇷_FR_法国_IPV4 (2)
   - 🇺🇸US-66.163.122.26-0160
   - '🇺🇸美国 | USA #17'
-  - '[www.v2nodes.com] vless-JP-1... #4'
   - '🇨🇦[www.v2nodes.com] trojan-CA-... #1'
   - 🇩🇪DE_4|3.5MB/s
   - 🇺🇸US_12|3.4MB/s
@@ -1431,7 +1346,6 @@ proxy-groups:
   - 🇨🇭瑞士 | CHE
   - 🇺🇸US-167.88.61.175-1386
   - 🇨🇦CA-216.152.147.93-0542
-  - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
   - DE_4|2.1MB/s
   - DE_6|1.1MB/s
   - 🇨🇦[www.v2nodes.com] trojan-CA-...
@@ -1440,7 +1354,6 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] trojan- #1'
   - 🇺🇸US_8|3.7MB/s
   - CN_3|1.3MB/s
-  - ❓Other_2|2.4MB/s
   - _US_美国_IPV4#2
   - '@DeltaKroneckerGithub_3021_IPV4'
   - 🇺🇸US_9|1.5MB/s
@@ -1450,10 +1363,10 @@ proxy-groups:
   - 机场推荐:dafei.de 美国 89_IPV4
   - 🇺🇸US_10|3.6MB/s|R002-260618
   - 🇳🇱NL_10|2.4MB/s
+  - 🇭🇰HK_1|1.1MB/s
   - 🇮🇹IT_6|1.8MB/s
   - 🇩🇪DE_10|4.3MB/s
   - 🇨🇦CA-216.152.147.85-0604
-  - 🇷🇺216296 | ⚡️Telegram - t.me/L...
   - 爱沙尼亚 V2CROSS.COM
   - 🇦🇺AU-103.224.212.211-0046
   - 🇺🇸US-66.163.114.106-2361
@@ -1462,8 +1375,6 @@ proxy-groups:
   - 🇺🇸US_25|3.2MB/s
   - 🇺🇸%'TLMNˌLKL
   - 🇺🇸US-216.106.186.33-0173
-  - 🇺🇸US-157.254.38.210-2467
-  - RELAY-141.193.213.21-1770
   - 爱沙尼亚 V2CROSS.COM#2
   - 🇩🇪德国 V2CROSS.COM
 - name: ♻️ 自动选择
@@ -1471,9 +1382,7 @@ proxy-groups:
   proxies:
   - 🇭🇰香港2
   - 🇹🇼台湾2
-  - 🇹🇼台湾
-  - 🇩🇪德国
-  - 其他-002
+  - 🇹🇼台湾3
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -1510,7 +1419,6 @@ proxy-groups:
   - 🇺🇸美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
   - 🇳🇱荷兰-001 |2.5MB/s|GPT⁺-NL
-  - '🇫🇮سرور رایگان و پرسرعت: v2rayvpno@ 2'
   - 🇮🇹意大利
   - 🇮🇹意大利2
   - 🇹🇼台湾#2
@@ -1557,14 +1465,15 @@ proxy-groups:
   - 🇩🇪DE_6|2.7MB/s
   - 🇩🇪DE_8|3.8MB/s
   - 🇳🇱NL_12|2.2MB/s
-  - 🇷🇺RU_1|3.2MB/s
   - 🇸🇬SG_2|1.3MB/s
   - 🇳🇱NL_6|4.6MB/s
   - 🇺🇸US_5|3.1MB/s
   - 🇷🇴RO_9|2.6MB/s
   - 🇺🇸US_10|1.1MB/s
   - 🇺🇸US_13|1.7MB/s
+  - 美国 CloudFlare节点 3
   - '🇮🇹意大利 | ITA #2'
+  - 🇷🇺197970 | ⚡️Telegram - t.me/S...
   - '🇮🇹意大利 | ITA #1'
   - 🇩🇪DE_5|1.4MB/s
   - 🇺🇸US_15|4.2MB/s
@@ -1581,6 +1490,7 @@ proxy-groups:
   - 🇮🇩ID_1|1.2MB/s
   - 🇧🇷BR_1|2.7MB/s
   - '🇺🇸美国 | USA #2 2'
+  - 🇷🇺202915 | ⚡️Telegram - t.me/S...
   - '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #11'
   - 🇨🇦CA-216.152.147.48-3164
@@ -1589,8 +1499,6 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] trojan-US-... #5'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #13'
   - 🇺🇸US_19|1.9MB/s
-  - US_23|2.2MB/s
-  - 美国 | USA 12
   - 🇺🇸US-167.88.61.198-0573
   - 🇺🇸US-167.88.61.52-3130
   - 🇨🇦CA-216.152.147.79-0148
@@ -1598,7 +1506,6 @@ proxy-groups:
   - 🇫🇷_FR_法国_IPV4 (2)
   - 🇺🇸US-66.163.122.26-0160
   - '🇺🇸美国 | USA #17'
-  - '[www.v2nodes.com] vless-JP-1... #4'
   - '🇨🇦[www.v2nodes.com] trojan-CA-... #1'
   - 🇩🇪DE_4|3.5MB/s
   - 🇺🇸US_12|3.4MB/s
@@ -1608,7 +1515,6 @@ proxy-groups:
   - 🇨🇭瑞士 | CHE
   - 🇺🇸US-167.88.61.175-1386
   - 🇨🇦CA-216.152.147.93-0542
-  - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
   - DE_4|2.1MB/s
   - DE_6|1.1MB/s
   - 🇨🇦[www.v2nodes.com] trojan-CA-...
@@ -1617,7 +1523,6 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] trojan- #1'
   - 🇺🇸US_8|3.7MB/s
   - CN_3|1.3MB/s
-  - ❓Other_2|2.4MB/s
   - _US_美国_IPV4#2
   - '@DeltaKroneckerGithub_3021_IPV4'
   - 🇺🇸US_9|1.5MB/s
@@ -1627,10 +1532,10 @@ proxy-groups:
   - 机场推荐:dafei.de 美国 89_IPV4
   - 🇺🇸US_10|3.6MB/s|R002-260618
   - 🇳🇱NL_10|2.4MB/s
+  - 🇭🇰HK_1|1.1MB/s
   - 🇮🇹IT_6|1.8MB/s
   - 🇩🇪DE_10|4.3MB/s
   - 🇨🇦CA-216.152.147.85-0604
-  - 🇷🇺216296 | ⚡️Telegram - t.me/L...
   - 爱沙尼亚 V2CROSS.COM
   - 🇦🇺AU-103.224.212.211-0046
   - 🇺🇸US-66.163.114.106-2361
@@ -1639,8 +1544,6 @@ proxy-groups:
   - 🇺🇸US_25|3.2MB/s
   - 🇺🇸%'TLMNˌLKL
   - 🇺🇸US-216.106.186.33-0173
-  - 🇺🇸US-157.254.38.210-2467
-  - RELAY-141.193.213.21-1770
   - 爱沙尼亚 V2CROSS.COM#2
   - 🇩🇪德国 V2CROSS.COM
   url: http://www.gstatic.com/generate_204
