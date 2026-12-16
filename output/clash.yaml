@@ -46,6 +46,19 @@ proxies:
   password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
+- name: 61@oneclickvpnkeys
+  server: 8d3887t.nl25.h1clayd.shop
+  port: 443
+  type: vless
+  tls: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  servername: 8d3887t.nl25.h1clayd.shop
+  host: 8d3887t.nl25.h1clayd.shop
+  path: /
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: "3c32e1d148f1b29c"
+  client-fingerprint: random
 - name: 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   server: 193.176.84.35
   port: 9002
@@ -166,42 +179,6 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸美国-001
-  server: 172.245.106.236
-  port: 52080
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
-- name: 🇺🇸美国-002
-  server: 172.245.106.236
-  port: 23567
-  type: vmess
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
 - name: 🇺🇸美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   server: 138.199.35.215
   port: 9002
@@ -316,6 +293,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇭🇰香港3#2
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
 - name: 🇯🇵日本2#2
   server: v2jp.k1.ssnss.live
   port: 44184
@@ -754,21 +738,6 @@ proxies:
   type: trojan
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: courses.connectingpeoplewithgreatjobs.com
-- name: 🇫🇷https://github.com/*********-*...#2
-  server: 62.210.28.175
-  port: 24667
-  type: hysteria
-  protocol: udp
-  up: 11 Mbps
-  up-speed: 4027937104
-  down: 55 Mbps
-  down-speed: 20
-  auth-str: dongtaiwang.com
-  auth: ZG9uZ3RhaXdhbmcuY29t
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
 - name: '🇺🇸[www.v2nodes.com] trojan-US-... #7'
   server: 170.101.101.53
   port: 443
@@ -973,44 +942,6 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: ❓Other_2|2.4MB/s
-  server: 8.6.112.30
-  port: 1014
-  type: wireguard
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  private-key: eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=
-  ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8af2:447b:a9b9:b420:ebff/128
-  mtu: 1420
-  udp: true
-- name: _US_美国_IPV4#2
-  server: 104.18.42.163
-  port: 443
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: '@DeltaKroneckerGithub_3021_IPV4'
-  server: 172.64.145.93
-  port: 443
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
 - name: 🇺🇸US_9|1.5MB/s
   server: 138.199.35.207
   port: 9002
@@ -1098,19 +1029,6 @@ proxies:
   type: trojan
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: cdn.connectingpeoplewithgreatjobs.com
-- name: 爱沙尼亚 V2CROSS.COM
-  server: 196.196.148.85
-  port: 443
-  type: vless
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: 5d0319t.nl7.h1clayd.click
-  host: 5d0319t.nl7.h1clayd.click
-  path: /
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: "361d0dd59c70516f"
-  client-fingerprint: random
 - name: 🇦🇺AU-103.224.212.211-0046
   server: 31.72img.xyz
   port: 443
@@ -1163,19 +1081,6 @@ proxies:
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
-- name: 爱沙尼亚 V2CROSS.COM#2
-  server: 196.196.148.227
-  port: 443
-  type: vless
-  tls: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  servername: 6d0d3ct.se5.h1clayd.shop
-  host: 6d0d3ct.se5.h1clayd.shop
-  path: /
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: "5d790b096b251cd7"
-  client-fingerprint: random
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -1186,6 +1091,7 @@ proxy-groups:
   - 🇹🇼台湾2
   - 🇹🇼台湾3
   - 🇹🇼台湾
+  - 61@oneclickvpnkeys
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -1206,8 +1112,6 @@ proxy-groups:
   - 🇷🇴罗马尼亚-018 |586KB/s
   - 🇷🇴罗马尼亚-019 |557KB/s
   - 🇷🇴罗马尼亚-020 |554KB/s
-  - 🇺🇸美国-001
-  - 🇺🇸美国-002
   - 🇺🇸美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
@@ -1226,6 +1130,7 @@ proxy-groups:
   - 🇮🇹意大利2
   - 🇹🇼台湾#2
   - 🇮🇹意大利2#2
+  - 🇭🇰香港3#2
   - 🇯🇵日本2#2
   - '🇮🇹Channel : @Daily_Configs 4'
   - 🇮🇹@FarazV2ray 3 2
@@ -1293,7 +1198,6 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #11'
   - 🇨🇦CA-216.152.147.48-3164
-  - 🇫🇷https://github.com/*********-*...#2
   - '🇺🇸[www.v2nodes.com] trojan-US-... #7'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #5'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #13'
@@ -1322,9 +1226,6 @@ proxy-groups:
   - 机场推荐:dafei.de 美国 15_IPV4
   - '🇳🇱[www.v2nodes.com] trojan- #1'
   - 🇺🇸US_8|3.7MB/s
-  - ❓Other_2|2.4MB/s
-  - _US_美国_IPV4#2
-  - '@DeltaKroneckerGithub_3021_IPV4'
   - 🇺🇸US_9|1.5MB/s
   - 🇺🇸US_11|2.7MB/s|P002-260618
   - ❓Other_2|1.8MB/s
@@ -1336,7 +1237,6 @@ proxy-groups:
   - 🇮🇹IT_6|1.8MB/s
   - 🇩🇪DE_10|4.3MB/s
   - 🇨🇦CA-216.152.147.85-0604
-  - 爱沙尼亚 V2CROSS.COM
   - 🇦🇺AU-103.224.212.211-0046
   - 🇺🇸US-66.163.114.106-2361
   - 🇺🇸US-66.163.114.166-2362
@@ -1345,7 +1245,6 @@ proxy-groups:
   - 🇺🇸%'TLMNˌLKL
   - 🇺🇸US-216.106.186.33-0173
   - 🇺🇸US-157.254.38.210-2467
-  - 爱沙尼亚 V2CROSS.COM#2
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -1353,6 +1252,7 @@ proxy-groups:
   - 🇹🇼台湾2
   - 🇹🇼台湾3
   - 🇹🇼台湾
+  - 61@oneclickvpnkeys
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -1373,8 +1273,6 @@ proxy-groups:
   - 🇷🇴罗马尼亚-018 |586KB/s
   - 🇷🇴罗马尼亚-019 |557KB/s
   - 🇷🇴罗马尼亚-020 |554KB/s
-  - 🇺🇸美国-001
-  - 🇺🇸美国-002
   - 🇺🇸美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
@@ -1393,6 +1291,7 @@ proxy-groups:
   - 🇮🇹意大利2
   - 🇹🇼台湾#2
   - 🇮🇹意大利2#2
+  - 🇭🇰香港3#2
   - 🇯🇵日本2#2
   - '🇮🇹Channel : @Daily_Configs 4'
   - 🇮🇹@FarazV2ray 3 2
@@ -1460,7 +1359,6 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #11'
   - 🇨🇦CA-216.152.147.48-3164
-  - 🇫🇷https://github.com/*********-*...#2
   - '🇺🇸[www.v2nodes.com] trojan-US-... #7'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #5'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #13'
@@ -1489,9 +1387,6 @@ proxy-groups:
   - 机场推荐:dafei.de 美国 15_IPV4
   - '🇳🇱[www.v2nodes.com] trojan- #1'
   - 🇺🇸US_8|3.7MB/s
-  - ❓Other_2|2.4MB/s
-  - _US_美国_IPV4#2
-  - '@DeltaKroneckerGithub_3021_IPV4'
   - 🇺🇸US_9|1.5MB/s
   - 🇺🇸US_11|2.7MB/s|P002-260618
   - ❓Other_2|1.8MB/s
@@ -1503,7 +1398,6 @@ proxy-groups:
   - 🇮🇹IT_6|1.8MB/s
   - 🇩🇪DE_10|4.3MB/s
   - 🇨🇦CA-216.152.147.85-0604
-  - 爱沙尼亚 V2CROSS.COM
   - 🇦🇺AU-103.224.212.211-0046
   - 🇺🇸US-66.163.114.106-2361
   - 🇺🇸US-66.163.114.166-2362
@@ -1512,7 +1406,6 @@ proxy-groups:
   - 🇺🇸%'TLMNˌLKL
   - 🇺🇸US-216.106.186.33-0173
   - 🇺🇸US-157.254.38.210-2467
-  - 爱沙尼亚 V2CROSS.COM#2
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
