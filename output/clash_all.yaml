@@ -186,12 +186,6 @@ proxies:
   port: 443
   skip-cert-verify: true
   tls: true
-- name: 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  type: http
-  server: 209.148.53.153
-  port: 8090
-  skip-cert-verify: true
-  tls: true
 - name: 美国-007 |1.0MB/s|TK-US|GPT⁺-US
   type: http
   server: 138.199.35.198
@@ -222,21 +216,6 @@ proxies:
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: 其他-005
-  type: vless
-  network: ws
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  server: 104.16.111.202
-  servername: jp3.yohototo.top
-  port: 443
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
 - name: 香港-021 |819KB/s
   type: http
   server: 154.26.192.123
@@ -331,13 +310,11 @@ proxy-groups:
   - 美国-003
   - 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-007 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
   - 荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-004 |1.6MB/s|TK-NL|GPT⁺-NL|GM-NL
-  - 其他-005
   - 香港-021 |819KB/s
   - 以色列 002
   - 美国 720
@@ -373,13 +350,11 @@ proxy-groups:
   - 美国-003
   - 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-007 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
   - 荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-004 |1.6MB/s|TK-NL|GPT⁺-NL|GM-NL
-  - 其他-005
   - 香港-021 |819KB/s
   - 以色列 002
   - 美国 720
