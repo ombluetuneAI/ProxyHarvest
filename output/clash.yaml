@@ -18,11 +18,11 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- name: 🇹🇼台湾2
-  server: a54ge.df6h451rh.xin
+- name: 🇭🇰香港2
+  server: ibsdsf.df6h451rh.xin
   port: 443
   type: anytls
-  password: 0324fbc29561
+  password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
 - name: 🇹🇼台湾3
@@ -30,6 +30,13 @@ proxies:
   port: 443
   type: anytls
   password: 2902c46c8493
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇹🇼台湾
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
 - name: 其他-001
@@ -724,6 +731,19 @@ proxies:
   type: trojan
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: courses.connectingpeoplewithgreatjobs.com
+- name: '[www.v2nodes.com] vless-JP-1... #2'
+  server: 172.67.156.147
+  port: 443
+  type: vless
+  tls: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  skip-cert-verify: false
 - name: '🇺🇸[www.v2nodes.com] trojan-US-... #7'
   server: 170.101.101.53
   port: 443
@@ -749,15 +769,6 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: US_23|2.2MB/s
-  server: 162.159.192.7
-  port: 4500
-  type: wireguard
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  private-key: 2DpN1E4RZmiBm7x2vlr6vFcIkjixfcTYZtGMlKYPZEM=
-  ip: 172.16.0.2/32
-  mtu: 1280
-  udp: true
 - name: 🇺🇸US-167.88.61.198-0573
   server: 167.88.61.198
   port: 443
@@ -1020,6 +1031,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: 🇭🇰HK_1|1.1MB/s
+  server: 2.26.204.46
+  port: 31003
+  type: socks5
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
 - name: 🇮🇹IT_6|1.8MB/s
   server: 69.16.157.244
   port: 1080
@@ -1068,16 +1085,6 @@ proxies:
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: learn.findconnectwithemployersandbuildprofessionalnetwork.com
   skip-cert-verify: false
-- name: 🇺🇸%'TLMNˌLKL
-  server: ssr2.762988.xyz
-  port: 33336
-  type: ssr
-  cipher: chacha20-ietf
-  password: dongtaiwang.com
-  protocol: auth_chain_a
-  obfs: tls1.2_ticket_auth
-  protocolparam: ''
-  obfsparam: ''
 - name: 🇺🇸US-216.106.186.33-0173
   server: resources.findlocaljobnetworkandbuildcommunityconnections.com
   port: 443
@@ -1096,8 +1103,9 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 🇹🇼台湾2
+  - 🇭🇰香港2
   - 🇹🇼台湾3
+  - 🇹🇼台湾
   - 其他-001
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
@@ -1205,11 +1213,11 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #11'
   - 🇨🇦CA-216.152.147.48-3164
+  - '[www.v2nodes.com] vless-JP-1... #2'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #7'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #5'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #13'
   - 🇺🇸US_19|1.9MB/s
-  - US_23|2.2MB/s
   - 🇺🇸US-167.88.61.198-0573
   - 🇺🇸US-167.88.61.52-3130
   - 🇨🇦CA-216.152.147.79-0148
@@ -1243,6 +1251,7 @@ proxy-groups:
   - 机场推荐:dafei.de 美国 89_IPV4
   - 🇺🇸US_10|3.6MB/s|R002-260618
   - 🇳🇱NL_10|2.4MB/s
+  - 🇭🇰HK_1|1.1MB/s
   - 🇮🇹IT_6|1.8MB/s
   - 🇩🇪DE_10|4.3MB/s
   - 🇨🇦CA-216.152.147.85-0604
@@ -1251,14 +1260,14 @@ proxy-groups:
   - 🇺🇸US-66.163.114.166-2362
   - 🇺🇸US-66.163.122.25-0457
   - 🇺🇸US_25|3.2MB/s
-  - 🇺🇸%'TLMNˌLKL
   - 🇺🇸US-216.106.186.33-0173
   - 🇺🇸US-157.254.38.210-2467
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇹🇼台湾2
+  - 🇭🇰香港2
   - 🇹🇼台湾3
+  - 🇹🇼台湾
   - 其他-001
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
@@ -1366,11 +1375,11 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] trojan-US-... #1'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #11'
   - 🇨🇦CA-216.152.147.48-3164
+  - '[www.v2nodes.com] vless-JP-1... #2'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #7'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #5'
   - '🇺🇸[www.v2nodes.com] trojan-US-... #13'
   - 🇺🇸US_19|1.9MB/s
-  - US_23|2.2MB/s
   - 🇺🇸US-167.88.61.198-0573
   - 🇺🇸US-167.88.61.52-3130
   - 🇨🇦CA-216.152.147.79-0148
@@ -1404,6 +1413,7 @@ proxy-groups:
   - 机场推荐:dafei.de 美国 89_IPV4
   - 🇺🇸US_10|3.6MB/s|R002-260618
   - 🇳🇱NL_10|2.4MB/s
+  - 🇭🇰HK_1|1.1MB/s
   - 🇮🇹IT_6|1.8MB/s
   - 🇩🇪DE_10|4.3MB/s
   - 🇨🇦CA-216.152.147.85-0604
@@ -1412,7 +1422,6 @@ proxy-groups:
   - 🇺🇸US-66.163.114.166-2362
   - 🇺🇸US-66.163.122.25-0457
   - 🇺🇸US_25|3.2MB/s
-  - 🇺🇸%'TLMNˌLKL
   - 🇺🇸US-216.106.186.33-0173
   - 🇺🇸US-157.254.38.210-2467
   url: http://www.gstatic.com/generate_204
