@@ -257,12 +257,6 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-- name: 拉脱维亚-001 |2.0MB/s|TK-LV|GPT⁺-LV|GM-LV
-  type: http
-  server: 185.219.159.16
-  port: 443
-  skip-cert-verify: true
-  tls: true
 - name: 美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 138.199.35.197
@@ -326,7 +320,6 @@ proxy-groups:
   - 以色列 002
   - 美国 720
   - 美国 723
-  - 拉脱维亚-001 |2.0MB/s|TK-LV|GPT⁺-LV|GM-LV
   - 美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
@@ -367,7 +360,6 @@ proxy-groups:
   - 以色列 002
   - 美国 720
   - 美国 723
-  - 拉脱维亚-001 |2.0MB/s|TK-LV|GPT⁺-LV|GM-LV
   - 美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
