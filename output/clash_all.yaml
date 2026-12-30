@@ -180,12 +180,6 @@ proxies:
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: 美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  type: http
-  server: 38.28.193.188
-  port: 443
-  skip-cert-verify: true
-  tls: true
 - name: 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 209.148.53.153
@@ -269,12 +263,6 @@ proxies:
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: 美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
-  type: http
-  server: 38.28.193.1
-  port: 443
-  skip-cert-verify: true
-  tls: true
 - name: 荷兰-001 |2.5MB/s|GPT⁺-NL
   type: http
   server: 84.17.47.123
@@ -309,7 +297,6 @@ proxy-groups:
   - 罗马尼亚-019 |557KB/s
   - 罗马尼亚-020 |554KB/s
   - 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-007 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
@@ -322,7 +309,6 @@ proxy-groups:
   - 美国 723
   - 美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
   - 荷兰-001 |2.5MB/s|GPT⁺-NL
 - name: ♻️ 自动选择
   type: url-test
@@ -349,7 +335,6 @@ proxy-groups:
   - 罗马尼亚-019 |557KB/s
   - 罗马尼亚-020 |554KB/s
   - 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-005 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-007 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
@@ -362,7 +347,6 @@ proxy-groups:
   - 美国 723
   - 美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-024 |2.0MB/s|TK-US|YT-US|GPT⁺-US
   - 荷兰-001 |2.5MB/s|GPT⁺-NL
   url: http://www.gstatic.com/generate_204
   interval: 300
