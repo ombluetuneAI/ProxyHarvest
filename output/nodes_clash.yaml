@@ -47,20 +47,6 @@ proxies:
     headers:
       Host: guanwang.awsno.com
   udp: true
-- name: 🇭🇰香港
-  server: 191.223.39.205
-  port: 443
-  type: vless
-  tls: true
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
-  servername: www.17173.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: "c6b71ca78e0b8edf"
-  client-fingerprint: random
-  skip-cert-verify: true
 - name: 美国5
   server: 172.67.190.164
   port: 443
@@ -77,32 +63,8 @@ proxies:
     headers:
       Host: guanwang.awsno.com
   udp: true
-- name: 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
-  server: 95.177.109.35
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱lrnbymaa
-  server: 89.222.112.193
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱⚡@BaleNet | چنل کانفیگ رایگان⚡️
-  server: 89.222.112.201
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy'
   server: 66.163.122.95
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱@ghand_sheken
-  server: 89.222.112.194
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -113,464 +75,32 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2
-  server: 89.222.112.198
+- name: 🇺🇸@MTproxy22_v2ray
+  server: 172.111.36.105
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸✅@vmessprotocol
-  server: 216.106.178.211
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@FarazV2ray
-  server: 216.106.182.239
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱YFZ 1044 @Outline_Vpn
-  server: leviko-nl8644.shopingggg.ir
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸Channel : @Daily_Config'
-  server: 172.111.36.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧@Artemisvpn1
-  server: 82.38.31.217
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧@v2raybaaz ³
-  server: 82.38.31.203
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🇩🇪Channel : @Daily_Configs'
-  server: 178.105.180.142
-  port: 4443
-  type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-  alterId: 0
-  cipher: auto
-  tls: false
-- name: 🇺🇸@prrofile_purple (تلگرام)
-  server: 66.163.123.122
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@prrofile_purple (تلگرام) 2
-  server: 216.106.178.233
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸✅@vmessprotocol 2
-  server: 173.208.189.234
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@BaleNet_robot| تست رایگان از ربات🤖
-  server: 140.150.199.42
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱lrnbymaa 2
-  server: 89.222.112.203
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭@bored_vpn
-  server: 79.127.184.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱@proxy_kafee جاوید شاه 👑 🇳🇱
-  server: 89.222.112.204
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧@outline_ir
-  server: 82.38.31.198
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇪🇸@MTproxy22_v2ray
-  server: 108.181.121.170
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3
-  server: 172.111.36.89
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4
-  server: leviko-nl1782.shopingggg.ir
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5
-  server: 66.163.123.20
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧lrnbymaa 3
-  server: 198.244.213.46
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸✅@vmessprotocol 3
-  server: 167.17.69.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸⚡@BaleNet | چنل کانفیگ رایگان⚡️ 2
-  server: 23.154.136.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 2
-  server: 216.106.178.234
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪@MTproxy22_v2ray 2
-  server: 156.67.120.205
-  port: 51628
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-- name: 🇺🇸@ghand_sheken 2
-  server: 38.128.66.100
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 4'
-  server: 216.152.149.158
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧82.38.31.184:8080
-  server: 82.38.31.184
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧82.38.31.185:8080
-  server: 82.38.31.185
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇨🇭@FarazV2ray 2
-  server: 149.50.214.5
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸Teymourlang |3
-  server: 67.220.71.124
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@prrofile_purple (تلگرام) 3
-  server: 216.106.178.79
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@FarazV2ray 3
-  server: 38.110.1.246
-  port: 18000
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-- name: 🇬🇧82.38.31.218:8080
-  server: 82.38.31.218
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🇨🇦سرور رایگان و پرسرعت: v2rayvpno@'
-  server: 23.162.200.198
-  port: 18000
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-- name: 🇳🇱@flyv2ray 2
-  server: 89.222.112.208
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧[
-  server: 82.38.31.186
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸@MTproxy22_v2ray 5
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 6'
-  server: 67.219.151.70
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@prrofile_purple (تلگرام) 4
-  server: 109.104.152.86
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@prrofile_purple (تلگرام) 5
-  server: 140.150.199.26
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧v2ray_dalghak
-  server: 82.38.31.199
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 8
-  server: 95.177.109.37
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@ghand_sheken 3
-  server: 67.220.73.178
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱@flyv2ray 3
-  server: 89.222.112.206
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸✅@vmessprotocol 5
-  server: 66.163.122.94
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧✅@vmessprotocol 6
-  server: 172.99.190.118
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@MTproxy22_v2ray 6
-  server: 67.220.71.53
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 7'
-  server: 216.152.149.173
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 8'
-  server: 142.202.49.108
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@prrofile_purple (تلگرام) 6
-  server: 38.91.101.201
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸Channel : @Daily_Configs 3'
-  server: 216.106.182.139
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧[ 2
-  server: 82.38.31.208
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧V2rayng_Fast
-  server: 82.38.31.204
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧82.38.31.205:8080
-  server: 82.38.31.205
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 5
-  server: 67.220.95.38
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@prrofile_purple (تلگرام) 7
-  server: 66.163.123.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸Channel : @Daily_Configs 4'
-  server: 67.220.73.133
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸سرور رایگان و پرسرعت: v2rayvpno@ 2'
-  server: 84.17.41.2
-  port: 18000
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-- name: 🇳🇱lrnbymaa 6
-  server: 193.29.139.235
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧82.38.31.190:8080
-  server: 82.38.31.190
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸@ghand_sheken 5
-  server: 149.40.57.134
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 11
-  server: leviko-nl4569.shopingggg.ir
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮@bored_vpn 2
-  server: fi-outgress.cdn.msemse.ru
-  port: 443
-  type: vless
-  tls: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  servername: fi-outgress.cdn.msemse.ru
-  host: fi-outgress.cdn.msemse.ru
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: "56cf3d9448b626bf"
-  client-fingerprint: random
-- name: 🇳🇱69@oneclickvpnkeys
-  server: 48.102.167.68
-  port: 443
-  type: vless
-  tls: true
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
-  servername: www.asus.com
-  host: www.asus.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
-    short-id: "b79e34c67850ba15"
-  client-fingerprint: random
-- name: 🇮🇪67@oneclickvpnkeys
-  server: 34.255.236.200
-  port: 443
-  type: vless
-  tls: true
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  servername: aws23-5f99.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
-      Host: aws23-5f99.ir-learn.com
-- name: 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 12
-  server: 38.107.226.194
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@MTproxy22_v2ray 8
+- name: 🇺🇸@MTproxy22_v2ray 2
   server: 38.22.17.129
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧v2ray_dalghak 2
-  server: 82.38.31.187
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸United States 🇺🇸
-  server: 38.68.134.139
+- name: 🇺🇸@prrofile_purple (تلگرام)
+  server: 140.150.199.26
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷@mehrosaboran
-  server: 46.105.222.156
+- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 3'
+  server: 142.202.49.108
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@MTproxy22_v2ray 11
-  server: 172.111.36.105
+- name: 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎
+  server: 67.220.95.38
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -581,89 +111,407 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸@ghand_sheken 7
+- name: 🇫🇷@mehrosaboran
+  server: 46.105.222.156
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧[
+  server: 82.38.31.208
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 2
+  server: 66.163.123.20
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@MTproxy22_v2ray 3
+  server: 67.220.71.53
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧Netherlands 2 - آزادی برای ایرانی
+  server: 82.38.31.202
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 52oj7TfWwYIH7IhsS5TR8b
+- name: 🇺🇸@proxy_kafee  👑 6
+  server: 216.106.178.234
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@FarazV2ray
+  server: 38.110.1.246
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇬🇧82.38.31.185:8080
+  server: 82.38.31.185
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸Teymourlang |3
+  server: 67.220.71.124
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧Netherlands 2 - آزادی برای ایرانی 2
+  server: 82.38.31.192
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 52oj7TfWwYIH7IhsS5TR8b
+- name: 🇬🇧Netherlands 3 - آزادی برای ایرانی
+  server: 82.38.31.180
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Cs67ClW6TZcNbLyGk1fWRI
+- name: 🇩🇪۱ گیگ هدیه فقط با یه کلیک روی علامت ↗️بزن
+  server: 156.67.120.205
+  port: 51628
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+- name: 🇺🇸@prrofile_purple (تلگرام) 2
+  server: 66.163.123.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸@VIPV2rayNGNP5
+  server: 108.181.121.170
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
+  server: 95.177.109.37
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 4'
+  server: 216.152.149.173
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸✅@vmessprotocol
+  server: 173.208.189.234
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸Channel : @Daily_Configs'
+  server: 216.106.182.139
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@FarazV2ray 2
+  server: 216.106.182.239
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@MTproxy22_v2ray 5
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2
+  server: 38.107.226.194
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸⚡@BaleNet | چنل کانفیگ رایگان⚡️
+  server: 23.154.136.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸Channel : @Daily_Configs 2'
+  server: 67.220.73.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@prrofile_purple (تلگرام) 3
+  server: 38.91.101.201
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧همه+اپراتور+ها
+  server: 82.38.31.200
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸@prrofile_purple (تلگرام) 4
+  server: 142.202.49.107
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@ghand_sheken
+  server: 38.128.66.100
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧Netherlands 2 - آزادی برای ایرانی 3
+  server: 82.38.31.220
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 52oj7TfWwYIH7IhsS5TR8b
+- name: 🇬🇧Netherlands 1 - آزادی برای ایرانی
+  server: 82.38.31.217
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: pyO5XvyCbP29yqK8XbrF11
+- name: 🇺🇸@prrofile_purple (تلگرام) 5
+  server: 216.106.178.79
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸✅@vmessprotocol 2
+  server: 66.163.122.94
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸✅@vmessprotocol 3
+  server: 167.17.69.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3
+  server: 172.111.36.89
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@ghand_sheken 2
+  server: 67.220.73.178
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 5'
+  server: 216.152.149.158
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@BaleNet_robot| تست رایگان از ربات🤖
+  server: 140.150.199.42
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 6'
+  server: 67.219.151.70
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇸🇬سرورهای رایگان و پرسرعت : @v2rayvpno'
+  server: 149.88.23.207
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇺🇸✅@vmessprotocol 4
+  server: 216.106.178.211
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@ghand_sheken 3
   server: 69.30.254.115
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 'Telegram : @Daily_Configs'
-  server: 5.61.28.51
-  port: 443
-  type: vless
-  tls: true
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
-  servername: v5p.sabermusic.ir
-  host: v5p.sabermusic.ir
-  path: /
-- name: 🇺🇸US_14_@proxy_kafee
-  server: 67.220.95.49
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇬🇧@FreakConfig 2
-  server: 82.38.31.46
+- name: 🇬🇧v2ray_dalghak
+  server: 82.38.31.187
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇺🇸@iguanaVPN-12
-  server: 15.204.247.206
-  port: 4444
-  type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 13'
-  server: 107.158.254.10
-  port: 8443
-  type: vless
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  servername: adfstat.yandex.ru
-  host: adfstat.yandex.ru
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: "d4b7e8c1a9f2b3e5"
-  client-fingerprint: random
-- name: 🇺🇸@@AhuraNetChannel
-  server: 172.111.36.156
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇧🇷@proxy_kafee 👑 14
+  server: 103.14.27.239
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪@Capoit
-  server: edge.dzen-se-1.com
+- name: 🇸🇬Join+Telegram:@Farah_VPN 🇸🇬
+  server: 149.88.23.202
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇳🇱Mahsa-5-RT1
+  server: 83.98.176.50
+  port: 55474
+  type: hysteria2
+  ports: 55474
+  password: i4m0rror75jagjgs
+  obfs: salamander
+  obfs-password: 527tqg1598vf563c
+  sni: microsoft.com
+  skip-cert-verify: true
+- name: 🇬🇧v2ray_dalghak 2
+  server: 82.38.31.199
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸@ghand_sheken 4
+  server: 149.40.57.134
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@prrofile_purple (تلگرام) 6
+  server: 66.163.123.122
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@prrofile_purple (تلگرام) 7
+  server: 216.106.178.233
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸@prrofile_purple (تلگرام) 8
+  server: 109.104.152.86
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5
+  server: 95.177.109.35
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧✅@vmessprotocol 5
+  server: 172.99.190.118
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧Netherlands 2 - آزادی برای ایرانی 5
+  server: 82.38.31.214
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 52oj7TfWwYIH7IhsS5TR8b
+- name: 🇺🇸Join+Telegram:@Farah_VPN 🇺🇸
+  server: 169.197.142.22
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇺🇸⚡@flyv2ray
+  server: 66.163.123.120
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸سرور رایگان و پرسرعت: v2rayvpno@'
+  server: 38.91.107.49
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 38.91.107.49
+- name: '🇺🇸Channel : @Daily_Configs 3'
+  server: 216.106.178.242
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧Netherlands 1 - آزادی برای ایرانی 5
+  server: 82.38.31.193
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: pyO5XvyCbP29yqK8XbrF11
+- name: 🇳🇱mahsa-4-RT3
+  server: 83.98.176.189
+  port: 47747
+  type: hysteria2
+  ports: 47747
+  password: MahsaNG-vpn-27200
+  obfs: salamander
+  obfs-password: iw5kye6efyodhuyk
+  sni: microsoft.com
+  skip-cert-verify: true
+- name: 🇩🇪کانفیگ تانل، تست رایگان
+  server: 216.106.187.177
+  port: 22324
+  type: vmess
+  uuid: 4c1672c7-376f-425e-aa19-29cedcde15a9
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇫🇷باهمستان آزادی 2 TCP
+  server: m3k67dwms3-51255166202-direct.tavafog.com
   port: 443
   type: vless
   tls: true
-  uuid: f10742d5-8660-44aa-a5db-2074c03be851
-  servername: edge.dzen-se-1.com
-  host: edge.dzen-se-1.com
+  uuid: m3k67dwms3
+  servername: m3k67dwms3-51255166202-direct.tavafog.com
+  alpn:
+  - h2
+  host: m3k67dwms3-51255166202-direct.tavafog.com
   path: /
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg
-    short-id: "19aa22f681923dc8"
-  client-fingerprint: random
-- name: 其他-002
-  server: 104.19.52.70
-  port: 8443
-  type: vless
-  tls: true
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  servername: edge-fef90023.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: edge-fef90023.pages.dev
-  skip-cert-verify: false
+- name: 🇬🇧۱ گیگ هدیه فقط با یه کلیک روی علامت ↗️بزن 6
+  server: 136.176.68.239
+  port: 22324
+  type: vmess
+  uuid: f146dd50-740d-48e9-a523-5fd916654c85
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇫🇷کانفیگ پرسرعت با قیمت عالی @rotexvpn
+  server: 54.36.209.221
+  port: 22
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: rvwD6ST56X0IqCVxinkkz7
 - name: 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   server: 193.176.84.35
   port: 9002
@@ -784,6 +632,42 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
+- name: 🇺🇸美国-001
+  server: 172.245.106.236
+  port: 52080
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
+- name: 🇺🇸美国-002
+  server: 172.245.106.236
+  port: 23567
+  type: vmess
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
 - name: 🇺🇸美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   server: 138.199.35.215
   port: 9002
@@ -834,24 +718,6 @@ proxies:
   password: gs4BXwT6SW
   tls: false
   skip-cert-verify: false
-- name: 🇸🇬以色列 002
-  server: 149.88.23.202
-  port: 18000
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-- name: 🇺🇸美国 723
-  server: 38.91.107.49
-  port: 18000
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
 - name: 🇺🇸美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   server: 138.199.35.197
   port: 9002
@@ -870,6 +736,151 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
+- name: '🇩🇪Channel : @Daily_Configs'
+  server: 178.105.180.142
+  port: 4443
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇨🇭@bored_vpn
+  server: 79.127.184.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧@outline_ir
+  server: 82.38.31.198
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧lrnbymaa 3
+  server: 198.244.213.46
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧82.38.31.184:8080
+  server: 82.38.31.184
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇨🇭@FarazV2ray 2
+  server: 149.50.214.5
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧82.38.31.218:8080
+  server: 82.38.31.218
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🇨🇦سرور رایگان و پرسرعت: v2rayvpno@'
+  server: 23.162.200.198
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇬🇧[#2
+  server: 82.38.31.186
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧82.38.31.190:8080
+  server: 82.38.31.190
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇫🇮@bored_vpn 2
+  server: fi-outgress.cdn.msemse.ru
+  port: 443
+  type: vless
+  tls: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  servername: fi-outgress.cdn.msemse.ru
+  host: fi-outgress.cdn.msemse.ru
+  path: /
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: "56cf3d9448b626bf"
+  client-fingerprint: random
+- name: 🇳🇱69@oneclickvpnkeys
+  server: 48.102.167.68
+  port: 443
+  type: vless
+  tls: true
+  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
+  servername: www.asus.com
+  host: www.asus.com
+  path: /
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
+    short-id: "b79e34c67850ba15"
+  client-fingerprint: random
+- name: 🇮🇪67@oneclickvpnkeys
+  server: 34.255.236.200
+  port: 443
+  type: vless
+  tls: true
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  servername: aws23-5f99.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: aws23-5f99.ir-learn.com
+- name: 🇺🇸United States 🇺🇸
+  server: 38.68.134.139
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_14_@proxy_kafee
+  server: 67.220.95.49
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸@iguanaVPN-12
+  server: 15.204.247.206
+  port: 4444
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 13'
+  server: 107.158.254.10
+  port: 8443
+  type: vless
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  servername: adfstat.yandex.ru
+  host: adfstat.yandex.ru
+  path: /
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: "d4b7e8c1a9f2b3e5"
+  client-fingerprint: random
+- name: 🇺🇸@@AhuraNetChannel
+  server: 172.111.36.156
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 香港2
   server: 104.17.182.135
   port: 443
@@ -896,7 +907,7 @@ proxies:
     headers:
       Host: firefly-free-nodes-91k.pages.dev
   skip-cert-verify: true
-- name: 🇺🇸美国5
+- name: 🇺🇸美国5 2
   server: 47.77.185.194
   port: 443
   type: vless
@@ -930,14 +941,8 @@ proxies:
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   sni: 171.22.183.158
   skip-cert-verify: false
-- name: '🇫🇷Channel : @Daily_Configs'
+- name: '🇫🇷Channel : @Daily_Configs 2'
   server: 79.127.134.247
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@prrofile_purple (تلگرام) 3#2
-  server: 142.202.49.107
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -956,12 +961,6 @@ proxies:
     public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
     short-id: "3893b2c91ed5b2e3"
   client-fingerprint: random
-- name: '🇺🇸Channel : @Daily_Configs 2'
-  server: 216.106.178.242
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇸Free x315 @Outline_Vpn
   server: 129.146.77.248
   port: 39495
@@ -981,14 +980,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@v2raybaaz
-  server: 169.197.142.22
-  port: 18000
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
 - name: 🇺🇸@FarazV2ray 4
   server: 67.220.95.3
   port: 18000
@@ -997,13 +988,7 @@ proxies:
   alterId: 0
   cipher: auto
   tls: false
-- name: 🇬🇧lrnbymaa 3#2
-  server: 82.38.31.202
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧@Capoit
+- name: 🇬🇧@Capoit 2
   server: 194.164.31.175
   port: 443
   type: vless
@@ -1017,7 +1002,7 @@ proxies:
     public-key: Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E
     short-id: "a8f46df4"
   client-fingerprint: random
-- name: 🇺🇸✅@vmessprotocol 4
+- name: 🇺🇸✅@vmessprotocol 4#2
   server: 23.154.136.86
   port: 19999
   type: ss
@@ -1035,19 +1020,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧@Shh_Proxy-New³
-  server: 57.129.132.223
-  port: 80
-  type: vmess
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: google.com
 - name: 🇯🇵96@oneclickvpnkeys
   server: 129.225.181.46
   port: 8443
@@ -1056,13 +1028,13 @@ proxies:
   password: oracle_hy2_pass_2026
   sni: bing.com
   skip-cert-verify: true
-- name: 🇺🇸@FreakConfig 2
+- name: 🇺🇸@FreakConfig 2 2
   server: 172.111.38.241
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸@flyv2ray 3
+- name: 🇺🇸@flyv2ray 3 2
   server: 23.154.136.236
   port: 19999
   type: ss
@@ -1095,32 +1067,12 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: 🇺🇸United States 🇺🇸 2
-  server: 66.163.123.120
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇸@flyv2ray 6
   server: 169.197.141.62
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱❇️13@oneclickvpnkeys
-  server: 155.94.135.176
-  port: 443
-  type: vless
-  tls: true
-  uuid: 08c66d85-3958-48f7-9292-b09585e21774
-  servername: www.blokker.nl
-  host: www.blokker.nl
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
-    short-id: "99b8d353e73e0b27"
-  client-fingerprint: random
 - name: 🇺🇸United States 🇺🇸 3
   server: 68.233.42.146
   port: 19999
@@ -1161,24 +1113,6 @@ proxies:
     short-id: "ed01ae834922b965"
   client-fingerprint: random
   skip-cert-verify: true
-- name: 🇬🇧@MTproxy22_v2ray 3
-  server: 82.38.31.220
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇮🇪66@oneclickvpnkeys
-  server: 63.33.112.153
-  port: 443
-  type: vless
-  tls: true
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
-  servername: aws95-03d6.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-    headers:
-      Host: aws95-03d6.ir-learn.com
 - name: 🇺🇸@MTproxy22_v2ray 12
   server: 38.128.66.211
   port: 19999
@@ -1232,7 +1166,7 @@ proxies:
     headers:
       Host: site.check-looks.space
   skip-cert-verify: false
-- name: 🇺🇸@prrofile_purple (تلگرام) 8
+- name: 🇺🇸@prrofile_purple (تلگرام) 8#2
   server: 38.114.121.182
   port: 19999
   type: ss
@@ -1310,14 +1244,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇬سرورهای رایگان و پرسرعت : @v2rayvpno'
-  server: 149.88.23.207
-  port: 18000
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
 - name: 🇺🇸@v2raybaaz ¹
   server: 15.204.247.124
   port: 2375
@@ -1455,7 +1381,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇷🇴@FarazV2ray 3
+- name: 🇷🇴@FarazV2ray 3 2
   server: 149.102.239.195
   port: 19999
   type: ss
@@ -1585,13 +1511,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国#2
-  server: de004.fjolskylduoryggisverndar.com
-  port: 443
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
 - name: 🇬🇧英国
   server: gb002.fjolskylduoryggisverndar.com
   port: 443
@@ -1725,19 +1644,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
-- name: 🇳🇱64@oneclickvpnkeys
-  server: 195.206.235.74
-  port: 443
-  type: vless
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: f0d7aft.nl13.h1clayd.click
-  host: f0d7aft.nl13.h1clayd.click
-  path: /
-  reality-opts:
-    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
-    short-id: "8956c57cb4c4f8d2"
-  client-fingerprint: random
 - name: 🇧🇷BR_16_@Surfboardv2ray
   server: 103.88.232.55
   port: 1270
@@ -1779,7 +1685,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹@FarazV2ray 3 2
+- name: 🇮🇹@FarazV2ray 3 2 2
   server: 202.50.253.54
   port: 19999
   type: ss
@@ -1791,7 +1697,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹@FarazV2ray 3 2 2
+- name: 🇮🇹@FarazV2ray 3 2 2 2
   server: 202.50.253.36
   port: 19999
   type: ss
@@ -1851,12 +1757,6 @@ proxies:
   type: ss
   cipher: aes-128-cfb
   password: shadowsocks
-- name: 🇬🇧GB-82.38.31.216-0563
-  server: 82.38.31.216
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇬🇧GB-146.70.61.37-0587
   server: 146.70.61.37
   port: 8080
@@ -1883,12 +1783,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.214-6280
-  server: 82.38.31.214
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱NL-193.29.139.147-0155
   server: 193.29.139.147
   port: 8080
@@ -1907,14 +1801,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇹🇼57@oneclickvpnkeys
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  type: hysteria2
-  ports: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
 - name: 🇺🇸US-138.199.42.68-0090
   server: 138.199.42.68
   port: 8080
@@ -1923,12 +1809,6 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇬🇧GB-82.38.31.212-0072
   server: 82.38.31.212
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.180-0087
-  server: 82.38.31.180
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
@@ -1950,12 +1830,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇬🇧GB-82.38.31.162-0087
-  server: 82.38.31.162
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇬🇧GB-82.38.31.47-0139
   server: 82.38.31.47
   port: 8080
@@ -1968,12 +1842,6 @@ proxies:
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧GB-82.38.31.61-0140
-  server: 82.38.31.61
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇨🇦CA-51.222.12.127-0198
   server: 51.222.12.127
   port: 445
@@ -2134,12 +2002,6 @@ proxies:
   type: http
   password: None
   tls: true
-- name: 🇬🇧GB-82.38.31.181-5584
-  server: 82.38.31.181
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇫🇷https://github.com/*********-*...
   server: 62.210.70.191
   port: 24667
@@ -2299,34 +2161,12 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.35-0106
-  server: 82.38.31.35
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: '🇮🇹意大利 | ITA #1'
   server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼100@oneclickvpnkeys 2
-  server: 160.187.100.109
-  port: 443
-  type: hysteria2
-  ports: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-- name: 🇹🇼98@oneclickvpnkeys 2
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  type: hysteria2
-  ports: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
-  skip-cert-verify: true
 - name: 🇸🇪32@oneclickvpnkeys
   server: 50.7.38.243
   port: 443
@@ -2605,13 +2445,6 @@ proxies:
   password: 1671a252e2a97dc2bda4e515475931da
   sni: www.bing.com
   skip-cert-verify: true
-- name: 🇹🇼205308 | ⚡️Telegram - t.me/S...
-  server: 160.187.100.109
-  port: 443
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 160.187.100.109
-  skip-cert-verify: true
 - name: 🇭🇰205301 | ⚡️Telegram - t.me/S...
   server: 202.146.222.89
   port: 443
@@ -2715,12 +2548,6 @@ proxies:
   type: trojan
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: blog.browseseniorrolesandenhanceyourcareertoday.com
-- name: 🇸🇬SG-149.88.107.74-2459
-  server: 149.88.107.74
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷FR-172.99.189.142-2416
   server: 172.99.189.142
   port: 19999
@@ -2861,22 +2688,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: _SC_塞舌尔->🇳🇱_NL_荷兰_IPV4
-  server: 196.196.148.63
-  port: 443
-  type: vless
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: 717252g.nl8.h1clayd.click
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 204adda7e3da
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: "d3bd772514c87d28"
-  client-fingerprint: random
-  skip-cert-verify: false
 - name: 机场推荐:dafei.de 美国 89_IPV4
   server: 188.114.99.137
   port: 443
@@ -2923,21 +2734,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇺🇸美国 | USA 8
-  server: 162.35.101.177
-  port: 443
-  type: vless
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: 0592efg.us8.h1clayd.click
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: "bd8f712209a9c283"
-  client-fingerprint: random
 - name: 🇨🇦CA-216.152.147.85-0604
   server: 216.152.147.85
   port: 443
@@ -2978,19 +2774,6 @@ proxies:
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-- name: 爱沙尼亚 V2CROSS.COM
-  server: 196.196.148.85
-  port: 443
-  type: vless
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: 5d0319t.nl7.h1clayd.click
-  host: 5d0319t.nl7.h1clayd.click
-  path: /
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: "361d0dd59c70516f"
-  client-fingerprint: random
 - name: 🇺🇸⚙️75@oneclickvpnkeys
   server: 179.254.94.184
   port: 8443
@@ -3077,19 +2860,6 @@ proxies:
   type: trojan
   password: f0eb8c92ce8946aaba856569cff1a16b
   sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
-- name: 🇳🇱美国 Xerox
-  server: 13.141.36.10
-  port: 443
-  type: vless
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: 5d0319t.nl7.h1clayd.click
-  host: 5d0319t.nl7.h1clayd.click
-  path: /
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: "361d0dd59c70516f"
-  client-fingerprint: random
 - name: 🇮🇳IN-152.67.8.205-5695
   server: 152.67.8.205
   port: 80
@@ -3114,18 +2884,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.193-0130
-  server: 82.38.31.193
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.192-0136
-  server: 82.38.31.192
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇬🇧GB-82.38.31.213-0567
   server: 82.38.31.213
   port: 8080
@@ -3140,12 +2898,6 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇬🇧GB-82.38.31.210-0177
   server: 82.38.31.210
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱NL-193.29.139.223-0196
-  server: 193.29.139.223
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
@@ -3810,12 +3562,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.201-0283
-  server: 82.38.31.201
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇬🇧GB-82.153.233.9-0263
   server: 82.153.233.9
   port: 19999
@@ -4586,12 +4332,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱NL-89.222.112.197-0136
-  server: 89.222.112.197
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧GB-172.99.190.149-0102
   server: 172.99.190.149
   port: 19999
@@ -4712,12 +4452,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷FR-54.36.209.221-0405
-  server: 54.36.209.221
-  port: 22
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: rvwD6ST56X0IqCVxinkkz7
 - name: 🇩🇪DE-64.204.147.72-3809
   server: 64.204.147.72
   port: 19999
@@ -4984,18 +4718,6 @@ proxies:
     path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
     headers:
       Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🇰🇿罗马尼亚 V2CROSS.COM
-  server: 89.44.193.52
-  port: 443
-  type: vmess
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: zhongya.glnyhlgc.com
-  network: ws
-  ws-opts:
-    path: /7788/secret
 - name: 🇮🇹IT-202.50.253.56-2731
   server: 202.50.253.56
   port: 19999
@@ -5034,32 +4756,46 @@ proxies:
     path: /
     headers:
       Host: tvvtvtv.pages.dev
-- name: 瑞典 V2CROSS.COM
-  server: ridding-dreary.video-streams.org
+- name: 🇺🇸US-216.167.38.175-2796
+  server: 216.167.38.175
+  port: 443
+  type: trojan
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  sni: 216-167-38-175.sslip.io
+- name: 🇫🇷美国 V2CROSS.COM
+  server: 172.99.189.26
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸北美地区 V2CROSS.COM
+  server: 169.197.141.149
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国 科罗拉多州NTT(美国)通信公司
+  server: 216.167.115.108
   port: 443
   type: vless
   tls: true
-  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
-  servername: ridding-dreary.video-streams.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ridding-dreary.video-streams.org
-- name: 🇳🇱以色列 V2CROSS.COM
-  server: 79.182.39.16
-  port: 443
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+  servername: tt.hysenvedio.top
+  host: tt.hysenvedio.top
+  path: /
+- name: 🇳🇱荷兰 V2CROSS.COM
+  server: 95.155.131.115
+  port: 52014
   type: vless
   tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: 15b171g.nl7.h1clayd.click
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 5b79e8a94241
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  servername: cloudflare.com
+  host: cloudflare.com
+  path: /
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: "50a749f0eccb628c"
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: "d4b7e8c1a9f2b3e5"
   client-fingerprint: random
 proxy-groups:
 - name: 🚀 节点选择
@@ -5069,96 +4805,77 @@ proxy-groups:
   - DIRECT
   - 🇰🇷韩国2
   - 美国4
-  - 🇭🇰香港
   - 美国5
-  - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
-  - 🇳🇱lrnbymaa
-  - 🇳🇱⚡@BaleNet | چنل کانفیگ رایگان⚡️
   - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy'
-  - 🇳🇱@ghand_sheken
   - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 2'
-  - 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2
-  - 🇺🇸✅@vmessprotocol
-  - 🇺🇸@FarazV2ray
-  - 🇳🇱YFZ 1044 @Outline_Vpn
-  - '🇺🇸Channel : @Daily_Config'
-  - 🇬🇧@Artemisvpn1
-  - 🇬🇧@v2raybaaz ³
-  - '🇩🇪Channel : @Daily_Configs'
+  - 🇺🇸@MTproxy22_v2ray
+  - 🇺🇸@MTproxy22_v2ray 2
   - 🇺🇸@prrofile_purple (تلگرام)
-  - 🇺🇸@prrofile_purple (تلگرام) 2
-  - 🇺🇸✅@vmessprotocol 2
-  - 🇺🇸@BaleNet_robot| تست رایگان از ربات🤖
-  - 🇳🇱lrnbymaa 2
-  - 🇨🇭@bored_vpn
-  - 🇳🇱@proxy_kafee جاوید شاه 👑 🇳🇱
-  - 🇬🇧@outline_ir
-  - 🇪🇸@MTproxy22_v2ray
-  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3
-  - 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4
-  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5
-  - 🇬🇧lrnbymaa 3
-  - 🇺🇸✅@vmessprotocol 3
-  - 🇺🇸⚡@BaleNet | چنل کانفیگ رایگان⚡️ 2
-  - 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 2
-  - 🇩🇪@MTproxy22_v2ray 2
-  - 🇺🇸@ghand_sheken 2
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 4'
-  - 🇬🇧82.38.31.184:8080
-  - 🇬🇧82.38.31.185:8080
-  - 🇨🇭@FarazV2ray 2
-  - 🇺🇸Teymourlang |3
-  - 🇺🇸@prrofile_purple (تلگرام) 3
-  - 🇺🇸@FarazV2ray 3
-  - 🇬🇧82.38.31.218:8080
-  - '🇨🇦سرور رایگان و پرسرعت: v2rayvpno@'
-  - 🇳🇱@flyv2ray 2
-  - 🇬🇧[
-  - 🇺🇸@MTproxy22_v2ray 5
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 6'
-  - 🇺🇸@prrofile_purple (تلگرام) 4
-  - 🇺🇸@prrofile_purple (تلگرام) 5
-  - 🇬🇧v2ray_dalghak
-  - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 8
-  - 🇺🇸@ghand_sheken 3
-  - 🇳🇱@flyv2ray 3
-  - 🇺🇸✅@vmessprotocol 5
-  - 🇬🇧✅@vmessprotocol 6
-  - 🇺🇸@MTproxy22_v2ray 6
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 7'
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 8'
-  - 🇺🇸@prrofile_purple (تلگرام) 6
-  - '🇺🇸Channel : @Daily_Configs 3'
-  - 🇬🇧[ 2
-  - 🇬🇧V2rayng_Fast
-  - 🇬🇧82.38.31.205:8080
-  - 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 5
-  - 🇺🇸@prrofile_purple (تلگرام) 7
-  - '🇺🇸Channel : @Daily_Configs 4'
-  - '🇺🇸سرور رایگان و پرسرعت: v2rayvpno@ 2'
-  - 🇳🇱lrnbymaa 6
-  - 🇬🇧82.38.31.190:8080
-  - 🇺🇸@ghand_sheken 5
-  - 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 11
-  - 🇫🇮@bored_vpn 2
-  - 🇳🇱69@oneclickvpnkeys
-  - 🇮🇪67@oneclickvpnkeys
-  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 12
-  - 🇺🇸@MTproxy22_v2ray 8
-  - 🇬🇧v2ray_dalghak 2
-  - 🇺🇸United States 🇺🇸
-  - 🇫🇷@mehrosaboran
-  - 🇺🇸@MTproxy22_v2ray 11
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 3'
+  - 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎
   - 🇬🇧@proxy_kafee 🚇
-  - 🇺🇸@ghand_sheken 7
-  - 'Telegram : @Daily_Configs'
-  - 🇺🇸US_14_@proxy_kafee
-  - 🇬🇧@FreakConfig 2
-  - 🇺🇸@iguanaVPN-12
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 13'
-  - 🇺🇸@@AhuraNetChannel
-  - 🇸🇪@Capoit
-  - 其他-002
+  - 🇫🇷@mehrosaboran
+  - 🇬🇧[
+  - 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 2
+  - 🇺🇸@MTproxy22_v2ray 3
+  - 🇬🇧Netherlands 2 - آزادی برای ایرانی
+  - 🇺🇸@proxy_kafee  👑 6
+  - 🇺🇸@FarazV2ray
+  - 🇬🇧82.38.31.185:8080
+  - 🇺🇸Teymourlang |3
+  - 🇬🇧Netherlands 2 - آزادی برای ایرانی 2
+  - 🇬🇧Netherlands 3 - آزادی برای ایرانی
+  - 🇩🇪۱ گیگ هدیه فقط با یه کلیک روی علامت ↗️بزن
+  - 🇺🇸@prrofile_purple (تلگرام) 2
+  - 🇪🇸@VIPV2rayNGNP5
+  - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 4'
+  - 🇺🇸✅@vmessprotocol
+  - '🇺🇸Channel : @Daily_Configs'
+  - 🇺🇸@FarazV2ray 2
+  - 🇺🇸@MTproxy22_v2ray 5
+  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2
+  - 🇺🇸⚡@BaleNet | چنل کانفیگ رایگان⚡️
+  - '🇺🇸Channel : @Daily_Configs 2'
+  - 🇺🇸@prrofile_purple (تلگرام) 3
+  - 🇬🇧همه+اپراتور+ها
+  - 🇺🇸@prrofile_purple (تلگرام) 4
+  - 🇺🇸@ghand_sheken
+  - 🇬🇧Netherlands 2 - آزادی برای ایرانی 3
+  - 🇬🇧Netherlands 1 - آزادی برای ایرانی
+  - 🇺🇸@prrofile_purple (تلگرام) 5
+  - 🇺🇸✅@vmessprotocol 2
+  - 🇺🇸✅@vmessprotocol 3
+  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3
+  - 🇺🇸@ghand_sheken 2
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 5'
+  - 🇺🇸@BaleNet_robot| تست رایگان از ربات🤖
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 6'
+  - '🇸🇬سرورهای رایگان و پرسرعت : @v2rayvpno'
+  - 🇺🇸✅@vmessprotocol 4
+  - 🇺🇸@ghand_sheken 3
+  - 🇬🇧v2ray_dalghak
+  - 🇧🇷@proxy_kafee 👑 14
+  - 🇸🇬Join+Telegram:@Farah_VPN 🇸🇬
+  - 🇳🇱Mahsa-5-RT1
+  - 🇬🇧v2ray_dalghak 2
+  - 🇺🇸@ghand_sheken 4
+  - 🇺🇸@prrofile_purple (تلگرام) 6
+  - 🇺🇸@prrofile_purple (تلگرام) 7
+  - 🇺🇸@prrofile_purple (تلگرام) 8
+  - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5
+  - 🇬🇧✅@vmessprotocol 5
+  - 🇬🇧Netherlands 2 - آزادی برای ایرانی 5
+  - 🇺🇸Join+Telegram:@Farah_VPN 🇺🇸
+  - 🇺🇸⚡@flyv2ray
+  - '🇺🇸سرور رایگان و پرسرعت: v2rayvpno@'
+  - '🇺🇸Channel : @Daily_Configs 3'
+  - 🇬🇧Netherlands 1 - آزادی برای ایرانی 5
+  - 🇳🇱mahsa-4-RT3
+  - 🇩🇪کانفیگ تانل، تست رایگان
+  - 🇫🇷باهمستان آزادی 2 TCP
+  - 🇬🇧۱ گیگ هدیه فقط با یه کلیک روی علامت ↗️بزن 6
+  - 🇫🇷کانفیگ پرسرعت با قیمت عالی @rotexvpn
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -5179,6 +4896,8 @@ proxy-groups:
   - 🇷🇴罗马尼亚-018 |586KB/s
   - 🇷🇴罗马尼亚-019 |557KB/s
   - 🇷🇴罗马尼亚-020 |554KB/s
+  - 🇺🇸美国-001
+  - 🇺🇸美国-002
   - 🇺🇸美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-007 |1.0MB/s|TK-US|GPT⁺-US
@@ -5187,52 +4906,59 @@ proxy-groups:
   - 🇳🇱荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 🇳🇱荷兰-004 |1.6MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 🇺🇸香港-021 |819KB/s
-  - 🇸🇬以色列 002
-  - 🇺🇸美国 723
   - 🇺🇸美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇳🇱荷兰-001 |2.5MB/s|GPT⁺-NL
+  - '🇩🇪Channel : @Daily_Configs'
+  - 🇨🇭@bored_vpn
+  - 🇬🇧@outline_ir
+  - 🇬🇧lrnbymaa 3
+  - 🇬🇧82.38.31.184:8080
+  - 🇨🇭@FarazV2ray 2
+  - 🇬🇧82.38.31.218:8080
+  - '🇨🇦سرور رایگان و پرسرعت: v2rayvpno@'
+  - 🇬🇧[#2
+  - 🇬🇧82.38.31.190:8080
+  - 🇫🇮@bored_vpn 2
+  - 🇳🇱69@oneclickvpnkeys
+  - 🇮🇪67@oneclickvpnkeys
+  - 🇺🇸United States 🇺🇸
+  - 🇺🇸US_14_@proxy_kafee
+  - 🇺🇸@iguanaVPN-12
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 13'
+  - 🇺🇸@@AhuraNetChannel
   - 香港2
   - 🇰🇷韩国#2
-  - 🇺🇸美国5
+  - 🇺🇸美国5 2
   - 🇯🇵日本6#2
   - 🇳🇱Netherlands 🇳🇱
-  - '🇫🇷Channel : @Daily_Configs'
-  - 🇺🇸@prrofile_purple (تلگرام) 3#2
+  - '🇫🇷Channel : @Daily_Configs 2'
   - 🇱🇻⛄32@oneclickvpnkeys
-  - '🇺🇸Channel : @Daily_Configs 2'
   - 🇺🇸Free x315 @Outline_Vpn
   - 🇺🇸✅@vmessprotocol 2#2
-  - 🇺🇸@v2raybaaz
   - 🇺🇸@FarazV2ray 4
-  - 🇬🇧lrnbymaa 3#2
-  - 🇬🇧@Capoit
-  - 🇺🇸✅@vmessprotocol 4
+  - 🇬🇧@Capoit 2
+  - 🇺🇸✅@vmessprotocol 4#2
   - 🇬🇧82.38.31.176:8080
   - 🇺🇸@proxy_kafee جاوید شاه 👑
-  - 🇬🇧@Shh_Proxy-New³
   - 🇯🇵96@oneclickvpnkeys
-  - 🇺🇸@FreakConfig 2
-  - 🇺🇸@flyv2ray 3
+  - 🇺🇸@FreakConfig 2 2
+  - 🇺🇸@flyv2ray 3 2
   - 🇺🇸US_1_@proxy_kafee
   - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 11'
   - 🇦🇹@Shh_Proxy-New⁵
-  - 🇺🇸United States 🇺🇸 2
   - 🇺🇸@flyv2ray 6
-  - 🇳🇱❇️13@oneclickvpnkeys
   - 🇺🇸United States 🇺🇸 3
   - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 14
   - 🇺🇸@MTproxy22_v2ray 14
   - 🇺🇸美国5#2
   - 🇩🇪德国2
-  - 🇬🇧@MTproxy22_v2ray 3
-  - 🇮🇪66@oneclickvpnkeys
   - 🇺🇸@MTproxy22_v2ray 12
   - 🇧🇬YFZ 535 @Outline_Vpn
   - '🇺🇸Channel : @Daily_Configs 4#2'
   - 🇺🇸100@oneclickvpnkeys
   - ✅@vmessprotocol 4 2
-  - 🇺🇸@prrofile_purple (تلگرام) 8
+  - 🇺🇸@prrofile_purple (تلگرام) 8#2
   - 🇺🇸✅@vmessprotocol 8
   - 🇺🇸@v2ray_Dalghak
   - 🇸🇬新加坡 2
@@ -5241,7 +4967,6 @@ proxy-groups:
   - 🇺🇸美国4 2
   - 🇺🇸✅@vmessprotocol 2#2#2
   - 🇬🇧✅@vmessprotocol 3 2
-  - '🇸🇬سرورهای رایگان و پرسرعت : @v2rayvpno'
   - 🇺🇸@v2raybaaz ¹
   - '🇺🇸Channel : @Daily_Configs 3 2'
   - 🇺🇸93@oneclickvpnkeys
@@ -5262,7 +4987,7 @@ proxy-groups:
   - '🇫🇷اگه میخوای قطع نشی جوین شو : @farsiproxy 10'
   - 🇺🇸United States 🇺🇸 3#2#2
   - 🇺🇸United States 🇺🇸 4
-  - 🇷🇴@FarazV2ray 3
+  - 🇷🇴@FarazV2ray 3 2
   - 🇩🇪YFZ 770 @Outline_Vpn
   - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 7 2
   - '🇫🇷Channel : @Daily_Configs 4 2'
@@ -5276,7 +5001,6 @@ proxy-groups:
   - 🇺🇸美国4#2
   - 🇺🇸美国5#2#2
   - 🇺🇸United States 🇺🇸#2#2#2
-  - 🇩🇪德国#2
   - 🇬🇧英国
   - 🇬🇧英国2
   - 🇺🇸美国2#2
@@ -5295,16 +5019,15 @@ proxy-groups:
   - 🇮🇹意大利2
   - 🇨🇦@VIPV2rayNGNP4
   - 🇺🇸@vpnbaZ
-  - 🇳🇱64@oneclickvpnkeys
   - 🇧🇷BR_16_@Surfboardv2ray
   - 🇮🇹意大利2#2
   - 🇯🇵日本2#2
   - 🇺🇸@ghand_sheken 2#2
   - 🇬🇧YFZ 158 @Outline_Vpn
   - '🇮🇹Channel : @Daily_Configs 4 2 2'
-  - 🇮🇹@FarazV2ray 3 2
-  - 🇮🇹@FarazV2ray 2 2
   - 🇮🇹@FarazV2ray 3 2 2
+  - 🇮🇹@FarazV2ray 2 2
+  - 🇮🇹@FarazV2ray 3 2 2 2
   - 🇮🇹@FarazV2ray 4 2
   - '🇳🇱Channel : @Daily_Configs 2#2'
   - 🇺🇸Czechia
@@ -5314,25 +5037,19 @@ proxy-groups:
   - 🇬🇧@vpnbaz
   - 🇿🇦@
   - 🇳🇱NL-109.201.152.181-0523
-  - 🇬🇧GB-82.38.31.216-0563
   - 🇬🇧GB-146.70.61.37-0587
   - 🇨🇦CA-137.184.174.93-0590
   - 🇫🇷FR-62.210.124.146-0887
   - 🇬🇧GB-82.38.31.179-0070
-  - 🇬🇧GB-82.38.31.214-6280
   - 🇳🇱NL-193.29.139.147-0155
   - 🇬🇧GB-82.38.31.48-0075
   - 🇬🇧GB-82.38.31.49-0073
-  - 🇹🇼57@oneclickvpnkeys
   - 🇺🇸US-138.199.42.68-0090
   - 🇬🇧GB-82.38.31.212-0072
-  - 🇬🇧GB-82.38.31.180-0087
   - 🇺🇸US-15.204.247.244-0131
   - 🇭🇰HK-156.245.232.239-0150
-  - 🇬🇧GB-82.38.31.162-0087
   - 🇬🇧GB-82.38.31.47-0139
   - 🇸🇬SG-68.183.227.4-0127
-  - 🇬🇧GB-82.38.31.61-0140
   - 🇨🇦CA-51.222.12.127-0198
   - 🇸🇬99@oneclickvpnkeys
   - 🇩🇪[www.v2nodes.com] ss-DE-1592...
@@ -5358,7 +5075,6 @@ proxy-groups:
   - 🇺🇸US_speednode_0131
   - 🇺🇸US_speednode_0134
   - 🇺🇸US_speednode_0140
-  - 🇬🇧GB-82.38.31.181-5584
   - 🇫🇷https://github.com/*********-*...
   - 🇬🇧[www.v2nodes.com] ss-AT-1595...
   - 🇳🇱NL_1|2.3MB/s
@@ -5381,10 +5097,7 @@ proxy-groups:
   - '🇺🇸美国 | USA #5'
   - '🇮🇹意大利 | ITA #2'
   - 🇺🇸US-95.215.201.18-2379
-  - 🇬🇧GB-82.38.31.35-0106
   - '🇮🇹意大利 | ITA #1'
-  - 🇹🇼100@oneclickvpnkeys 2
-  - 🇹🇼98@oneclickvpnkeys 2
   - 🇸🇪32@oneclickvpnkeys
   - 🇸🇪93@oneclickvpnkeys 2
   - 🇩🇪DE_5|1.4MB/s
@@ -5422,7 +5135,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇫🇷_FR_法国_IPV4 (2)
   - 🇰🇷205310 | ⚡️Telegram - t.me/S...
-  - 🇹🇼205308 | ⚡️Telegram - t.me/S...
   - 🇭🇰205301 | ⚡️Telegram - t.me/S...
   - 🇺🇸US-172.111.38.72-2912
   - 🇦🇹AT-152.53.1.57-2864
@@ -5438,7 +5150,6 @@ proxy-groups:
   - 🇺🇸US-84.20.27.183-2476
   - 🇺🇸US-169.197.142.68-2470
   - 🇺🇸US-167.88.61.175-1386
-  - 🇸🇬SG-149.88.107.74-2459
   - 🇫🇷FR-172.99.189.142-2416
   - 🇫🇷FR-23.162.152.22-2413
   - 🇫🇷FR-167.17.64.22-2418
@@ -5461,20 +5172,17 @@ proxy-groups:
   - 🇺🇸US-23.230.52.119-2926
   - 🇺🇸US_9|1.5MB/s
   - 🇺🇸US_11|2.7MB/s|P002-260618
-  - _SC_塞舌尔->🇳🇱_NL_荷兰_IPV4
   - 机场推荐:dafei.de 美国 89_IPV4
   - 🇺🇸US_10|3.6MB/s|R002-260618
   - 🇭🇰HK_1|1.1MB/s
   - 🇮🇹IT_6|1.8MB/s
   - 美国 | USA 2
-  - 🇺🇸美国 | USA 8
   - 🇨🇦CA-216.152.147.85-0604
   - 🇸🇬33@oneclickvpnkeys
   - 🇺🇸97@oneclickvpnkeys
   - 🇺🇸US-173.244.56.6-0254
   - 🇬🇧GB-141.98.101.181-0249
   - 🇺🇸US-173.244.56.9-0136
-  - 爱沙尼亚 V2CROSS.COM
   - 🇺🇸⚙️75@oneclickvpnkeys
   - 🇬🇧GB-141.98.101.178-0470
   - 🇬🇧GB-141.98.101.182-5603
@@ -5489,16 +5197,12 @@ proxy-groups:
   - 🇺🇸US-15.204.247.244-0184
   - 🇺🇸US_25|3.2MB/s
   - 🇺🇸US-216.106.186.33-0173
-  - 🇳🇱美国 Xerox
   - 🇮🇳IN-152.67.8.205-5695
   - 🇷🇺RU-130.49.189.158-0261
   - 🇬🇧GB-82.38.31.191-0138
-  - 🇬🇧GB-82.38.31.193-0130
-  - 🇬🇧GB-82.38.31.192-0136
   - 🇬🇧GB-82.38.31.213-0567
   - 🇬🇧GB-82.38.31.178-0568
   - 🇬🇧GB-82.38.31.210-0177
-  - 🇳🇱NL-193.29.139.223-0196
   - 🇳🇱NL-193.29.139.168-0185
   - 🇬🇧GB-82.38.31.194-0191
   - 🇬🇧GB-82.38.31.207-0223
@@ -5609,7 +5313,6 @@ proxy-groups:
   - 🇦🇪AE-151.247.78.45-0299
   - 🇺🇸US-185.155.103.209-0188
   - 🇯🇵JP-163.8.44.18-5729
-  - 🇬🇧GB-82.38.31.201-0283
   - 🇬🇧GB-82.153.233.9-0263
   - 🇩🇪DE-151.242.31.36-0341
   - 🇨🇭CH-178.94.213.18-0261
@@ -5730,7 +5433,6 @@ proxy-groups:
   - 🇩🇪DE-64.204.147.81-0073
   - 🇺🇸US-38.86.135.39-0160
   - 🇬🇧GB-172.99.190.13-0100
-  - 🇳🇱NL-89.222.112.197-0136
   - 🇬🇧GB-172.99.190.149-0102
   - 🇳🇬NG-31.57.98.9-1290
   - 🇿🇦ZA-217.217.207.18-0233
@@ -5751,7 +5453,6 @@ proxy-groups:
   - 🇩🇪DE-64.204.147.135-0071
   - 🇩🇪DE-64.204.147.63-3777
   - 🇩🇪DE-64.204.147.27-3815
-  - 🇫🇷FR-54.36.209.221-0405
   - 🇩🇪DE-64.204.147.72-3809
   - 🇬🇧GB-66.163.117.245-0106
   - 🇩🇪美国 加州#2
@@ -5784,108 +5485,91 @@ proxy-groups:
   - 🇮🇹新西兰 V2CROSS.COM 2
   - 🇫🇷美国 华盛顿Cogent通信公司#2
   - 巴西圣保罗 CloudFlare节点 2
-  - 🇰🇿罗马尼亚 V2CROSS.COM
   - 🇮🇹IT-202.50.253.56-2731
   - 🇩🇪DE-151.242.31.144-5615
   - 🇺🇸印度尼西亚 V2CROSS.COM
   - 美国 CloudFlare节点#2
-  - 瑞典 V2CROSS.COM
-  - 🇳🇱以色列 V2CROSS.COM
+  - 🇺🇸US-216.167.38.175-2796
+  - 🇫🇷美国 V2CROSS.COM
+  - 🇺🇸北美地区 V2CROSS.COM
+  - 🇺🇸美国 科罗拉多州NTT(美国)通信公司
+  - 🇳🇱荷兰 V2CROSS.COM
 - name: ♻️ 自动选择
   type: url-test
   proxies:
   - 🇰🇷韩国2
   - 美国4
-  - 🇭🇰香港
   - 美国5
-  - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
-  - 🇳🇱lrnbymaa
-  - 🇳🇱⚡@BaleNet | چنل کانفیگ رایگان⚡️
   - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy'
-  - 🇳🇱@ghand_sheken
   - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 2'
-  - 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2
-  - 🇺🇸✅@vmessprotocol
-  - 🇺🇸@FarazV2ray
-  - 🇳🇱YFZ 1044 @Outline_Vpn
-  - '🇺🇸Channel : @Daily_Config'
-  - 🇬🇧@Artemisvpn1
-  - 🇬🇧@v2raybaaz ³
-  - '🇩🇪Channel : @Daily_Configs'
+  - 🇺🇸@MTproxy22_v2ray
+  - 🇺🇸@MTproxy22_v2ray 2
   - 🇺🇸@prrofile_purple (تلگرام)
-  - 🇺🇸@prrofile_purple (تلگرام) 2
-  - 🇺🇸✅@vmessprotocol 2
-  - 🇺🇸@BaleNet_robot| تست رایگان از ربات🤖
-  - 🇳🇱lrnbymaa 2
-  - 🇨🇭@bored_vpn
-  - 🇳🇱@proxy_kafee جاوید شاه 👑 🇳🇱
-  - 🇬🇧@outline_ir
-  - 🇪🇸@MTproxy22_v2ray
-  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3
-  - 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4
-  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5
-  - 🇬🇧lrnbymaa 3
-  - 🇺🇸✅@vmessprotocol 3
-  - 🇺🇸⚡@BaleNet | چنل کانفیگ رایگان⚡️ 2
-  - 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 2
-  - 🇩🇪@MTproxy22_v2ray 2
-  - 🇺🇸@ghand_sheken 2
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 4'
-  - 🇬🇧82.38.31.184:8080
-  - 🇬🇧82.38.31.185:8080
-  - 🇨🇭@FarazV2ray 2
-  - 🇺🇸Teymourlang |3
-  - 🇺🇸@prrofile_purple (تلگرام) 3
-  - 🇺🇸@FarazV2ray 3
-  - 🇬🇧82.38.31.218:8080
-  - '🇨🇦سرور رایگان و پرسرعت: v2rayvpno@'
-  - 🇳🇱@flyv2ray 2
-  - 🇬🇧[
-  - 🇺🇸@MTproxy22_v2ray 5
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 6'
-  - 🇺🇸@prrofile_purple (تلگرام) 4
-  - 🇺🇸@prrofile_purple (تلگرام) 5
-  - 🇬🇧v2ray_dalghak
-  - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 8
-  - 🇺🇸@ghand_sheken 3
-  - 🇳🇱@flyv2ray 3
-  - 🇺🇸✅@vmessprotocol 5
-  - 🇬🇧✅@vmessprotocol 6
-  - 🇺🇸@MTproxy22_v2ray 6
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 7'
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 8'
-  - 🇺🇸@prrofile_purple (تلگرام) 6
-  - '🇺🇸Channel : @Daily_Configs 3'
-  - 🇬🇧[ 2
-  - 🇬🇧V2rayng_Fast
-  - 🇬🇧82.38.31.205:8080
-  - 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 5
-  - 🇺🇸@prrofile_purple (تلگرام) 7
-  - '🇺🇸Channel : @Daily_Configs 4'
-  - '🇺🇸سرور رایگان و پرسرعت: v2rayvpno@ 2'
-  - 🇳🇱lrnbymaa 6
-  - 🇬🇧82.38.31.190:8080
-  - 🇺🇸@ghand_sheken 5
-  - 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 11
-  - 🇫🇮@bored_vpn 2
-  - 🇳🇱69@oneclickvpnkeys
-  - 🇮🇪67@oneclickvpnkeys
-  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 12
-  - 🇺🇸@MTproxy22_v2ray 8
-  - 🇬🇧v2ray_dalghak 2
-  - 🇺🇸United States 🇺🇸
-  - 🇫🇷@mehrosaboran
-  - 🇺🇸@MTproxy22_v2ray 11
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 3'
+  - 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎
   - 🇬🇧@proxy_kafee 🚇
-  - 🇺🇸@ghand_sheken 7
-  - 'Telegram : @Daily_Configs'
-  - 🇺🇸US_14_@proxy_kafee
-  - 🇬🇧@FreakConfig 2
-  - 🇺🇸@iguanaVPN-12
-  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 13'
-  - 🇺🇸@@AhuraNetChannel
-  - 🇸🇪@Capoit
-  - 其他-002
+  - 🇫🇷@mehrosaboran
+  - 🇬🇧[
+  - 🇺🇸یکماهه 60 تومن|@BaleNet_robot💎 2
+  - 🇺🇸@MTproxy22_v2ray 3
+  - 🇬🇧Netherlands 2 - آزادی برای ایرانی
+  - 🇺🇸@proxy_kafee  👑 6
+  - 🇺🇸@FarazV2ray
+  - 🇬🇧82.38.31.185:8080
+  - 🇺🇸Teymourlang |3
+  - 🇬🇧Netherlands 2 - آزادی برای ایرانی 2
+  - 🇬🇧Netherlands 3 - آزادی برای ایرانی
+  - 🇩🇪۱ گیگ هدیه فقط با یه کلیک روی علامت ↗️بزن
+  - 🇺🇸@prrofile_purple (تلگرام) 2
+  - 🇪🇸@VIPV2rayNGNP5
+  - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 4'
+  - 🇺🇸✅@vmessprotocol
+  - '🇺🇸Channel : @Daily_Configs'
+  - 🇺🇸@FarazV2ray 2
+  - 🇺🇸@MTproxy22_v2ray 5
+  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2
+  - 🇺🇸⚡@BaleNet | چنل کانفیگ رایگان⚡️
+  - '🇺🇸Channel : @Daily_Configs 2'
+  - 🇺🇸@prrofile_purple (تلگرام) 3
+  - 🇬🇧همه+اپراتور+ها
+  - 🇺🇸@prrofile_purple (تلگرام) 4
+  - 🇺🇸@ghand_sheken
+  - 🇬🇧Netherlands 2 - آزادی برای ایرانی 3
+  - 🇬🇧Netherlands 1 - آزادی برای ایرانی
+  - 🇺🇸@prrofile_purple (تلگرام) 5
+  - 🇺🇸✅@vmessprotocol 2
+  - 🇺🇸✅@vmessprotocol 3
+  - 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3
+  - 🇺🇸@ghand_sheken 2
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 5'
+  - 🇺🇸@BaleNet_robot| تست رایگان از ربات🤖
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 6'
+  - '🇸🇬سرورهای رایگان و پرسرعت : @v2rayvpno'
+  - 🇺🇸✅@vmessprotocol 4
+  - 🇺🇸@ghand_sheken 3
+  - 🇬🇧v2ray_dalghak
+  - 🇧🇷@proxy_kafee 👑 14
+  - 🇸🇬Join+Telegram:@Farah_VPN 🇸🇬
+  - 🇳🇱Mahsa-5-RT1
+  - 🇬🇧v2ray_dalghak 2
+  - 🇺🇸@ghand_sheken 4
+  - 🇺🇸@prrofile_purple (تلگرام) 6
+  - 🇺🇸@prrofile_purple (تلگرام) 7
+  - 🇺🇸@prrofile_purple (تلگرام) 8
+  - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5
+  - 🇬🇧✅@vmessprotocol 5
+  - 🇬🇧Netherlands 2 - آزادی برای ایرانی 5
+  - 🇺🇸Join+Telegram:@Farah_VPN 🇺🇸
+  - 🇺🇸⚡@flyv2ray
+  - '🇺🇸سرور رایگان و پرسرعت: v2rayvpno@'
+  - '🇺🇸Channel : @Daily_Configs 3'
+  - 🇬🇧Netherlands 1 - آزادی برای ایرانی 5
+  - 🇳🇱mahsa-4-RT3
+  - 🇩🇪کانفیگ تانل، تست رایگان
+  - 🇫🇷باهمستان آزادی 2 TCP
+  - 🇬🇧۱ گیگ هدیه فقط با یه کلیک روی علامت ↗️بزن 6
+  - 🇫🇷کانفیگ پرسرعت با قیمت عالی @rotexvpn
   - 🇷🇴罗马尼亚-001 |3.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   - 🇷🇴罗马尼亚-003 |1.4MB/s
@@ -5906,6 +5590,8 @@ proxy-groups:
   - 🇷🇴罗马尼亚-018 |586KB/s
   - 🇷🇴罗马尼亚-019 |557KB/s
   - 🇷🇴罗马尼亚-020 |554KB/s
+  - 🇺🇸美国-001
+  - 🇺🇸美国-002
   - 🇺🇸美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-007 |1.0MB/s|TK-US|GPT⁺-US
@@ -5914,52 +5600,59 @@ proxy-groups:
   - 🇳🇱荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 🇳🇱荷兰-004 |1.6MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 🇺🇸香港-021 |819KB/s
-  - 🇸🇬以色列 002
-  - 🇺🇸美国 723
   - 🇺🇸美国-017 |3.1MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇺🇸美国-018 |3.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 🇳🇱荷兰-001 |2.5MB/s|GPT⁺-NL
+  - '🇩🇪Channel : @Daily_Configs'
+  - 🇨🇭@bored_vpn
+  - 🇬🇧@outline_ir
+  - 🇬🇧lrnbymaa 3
+  - 🇬🇧82.38.31.184:8080
+  - 🇨🇭@FarazV2ray 2
+  - 🇬🇧82.38.31.218:8080
+  - '🇨🇦سرور رایگان و پرسرعت: v2rayvpno@'
+  - 🇬🇧[#2
+  - 🇬🇧82.38.31.190:8080
+  - 🇫🇮@bored_vpn 2
+  - 🇳🇱69@oneclickvpnkeys
+  - 🇮🇪67@oneclickvpnkeys
+  - 🇺🇸United States 🇺🇸
+  - 🇺🇸US_14_@proxy_kafee
+  - 🇺🇸@iguanaVPN-12
+  - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 13'
+  - 🇺🇸@@AhuraNetChannel
   - 香港2
   - 🇰🇷韩国#2
-  - 🇺🇸美国5
+  - 🇺🇸美国5 2
   - 🇯🇵日本6#2
   - 🇳🇱Netherlands 🇳🇱
-  - '🇫🇷Channel : @Daily_Configs'
-  - 🇺🇸@prrofile_purple (تلگرام) 3#2
+  - '🇫🇷Channel : @Daily_Configs 2'
   - 🇱🇻⛄32@oneclickvpnkeys
-  - '🇺🇸Channel : @Daily_Configs 2'
   - 🇺🇸Free x315 @Outline_Vpn
   - 🇺🇸✅@vmessprotocol 2#2
-  - 🇺🇸@v2raybaaz
   - 🇺🇸@FarazV2ray 4
-  - 🇬🇧lrnbymaa 3#2
-  - 🇬🇧@Capoit
-  - 🇺🇸✅@vmessprotocol 4
+  - 🇬🇧@Capoit 2
+  - 🇺🇸✅@vmessprotocol 4#2
   - 🇬🇧82.38.31.176:8080
   - 🇺🇸@proxy_kafee جاوید شاه 👑
-  - 🇬🇧@Shh_Proxy-New³
   - 🇯🇵96@oneclickvpnkeys
-  - 🇺🇸@FreakConfig 2
-  - 🇺🇸@flyv2ray 3
+  - 🇺🇸@FreakConfig 2 2
+  - 🇺🇸@flyv2ray 3 2
   - 🇺🇸US_1_@proxy_kafee
   - '🇺🇸اگه میخوای قطع نشی جوین شو : @farsiproxy 11'
   - 🇦🇹@Shh_Proxy-New⁵
-  - 🇺🇸United States 🇺🇸 2
   - 🇺🇸@flyv2ray 6
-  - 🇳🇱❇️13@oneclickvpnkeys
   - 🇺🇸United States 🇺🇸 3
   - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 14
   - 🇺🇸@MTproxy22_v2ray 14
   - 🇺🇸美国5#2
   - 🇩🇪德国2
-  - 🇬🇧@MTproxy22_v2ray 3
-  - 🇮🇪66@oneclickvpnkeys
   - 🇺🇸@MTproxy22_v2ray 12
   - 🇧🇬YFZ 535 @Outline_Vpn
   - '🇺🇸Channel : @Daily_Configs 4#2'
   - 🇺🇸100@oneclickvpnkeys
   - ✅@vmessprotocol 4 2
-  - 🇺🇸@prrofile_purple (تلگرام) 8
+  - 🇺🇸@prrofile_purple (تلگرام) 8#2
   - 🇺🇸✅@vmessprotocol 8
   - 🇺🇸@v2ray_Dalghak
   - 🇸🇬新加坡 2
@@ -5968,7 +5661,6 @@ proxy-groups:
   - 🇺🇸美国4 2
   - 🇺🇸✅@vmessprotocol 2#2#2
   - 🇬🇧✅@vmessprotocol 3 2
-  - '🇸🇬سرورهای رایگان و پرسرعت : @v2rayvpno'
   - 🇺🇸@v2raybaaz ¹
   - '🇺🇸Channel : @Daily_Configs 3 2'
   - 🇺🇸93@oneclickvpnkeys
@@ -5989,7 +5681,7 @@ proxy-groups:
   - '🇫🇷اگه میخوای قطع نشی جوین شو : @farsiproxy 10'
   - 🇺🇸United States 🇺🇸 3#2#2
   - 🇺🇸United States 🇺🇸 4
-  - 🇷🇴@FarazV2ray 3
+  - 🇷🇴@FarazV2ray 3 2
   - 🇩🇪YFZ 770 @Outline_Vpn
   - 🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 7 2
   - '🇫🇷Channel : @Daily_Configs 4 2'
@@ -6003,7 +5695,6 @@ proxy-groups:
   - 🇺🇸美国4#2
   - 🇺🇸美国5#2#2
   - 🇺🇸United States 🇺🇸#2#2#2
-  - 🇩🇪德国#2
   - 🇬🇧英国
   - 🇬🇧英国2
   - 🇺🇸美国2#2
@@ -6022,16 +5713,15 @@ proxy-groups:
   - 🇮🇹意大利2
   - 🇨🇦@VIPV2rayNGNP4
   - 🇺🇸@vpnbaZ
-  - 🇳🇱64@oneclickvpnkeys
   - 🇧🇷BR_16_@Surfboardv2ray
   - 🇮🇹意大利2#2
   - 🇯🇵日本2#2
   - 🇺🇸@ghand_sheken 2#2
   - 🇬🇧YFZ 158 @Outline_Vpn
   - '🇮🇹Channel : @Daily_Configs 4 2 2'
-  - 🇮🇹@FarazV2ray 3 2
-  - 🇮🇹@FarazV2ray 2 2
   - 🇮🇹@FarazV2ray 3 2 2
+  - 🇮🇹@FarazV2ray 2 2
+  - 🇮🇹@FarazV2ray 3 2 2 2
   - 🇮🇹@FarazV2ray 4 2
   - '🇳🇱Channel : @Daily_Configs 2#2'
   - 🇺🇸Czechia
@@ -6041,25 +5731,19 @@ proxy-groups:
   - 🇬🇧@vpnbaz
   - 🇿🇦@
   - 🇳🇱NL-109.201.152.181-0523
-  - 🇬🇧GB-82.38.31.216-0563
   - 🇬🇧GB-146.70.61.37-0587
   - 🇨🇦CA-137.184.174.93-0590
   - 🇫🇷FR-62.210.124.146-0887
   - 🇬🇧GB-82.38.31.179-0070
-  - 🇬🇧GB-82.38.31.214-6280
   - 🇳🇱NL-193.29.139.147-0155
   - 🇬🇧GB-82.38.31.48-0075
   - 🇬🇧GB-82.38.31.49-0073
-  - 🇹🇼57@oneclickvpnkeys
   - 🇺🇸US-138.199.42.68-0090
   - 🇬🇧GB-82.38.31.212-0072
-  - 🇬🇧GB-82.38.31.180-0087
   - 🇺🇸US-15.204.247.244-0131
   - 🇭🇰HK-156.245.232.239-0150
-  - 🇬🇧GB-82.38.31.162-0087
   - 🇬🇧GB-82.38.31.47-0139
   - 🇸🇬SG-68.183.227.4-0127
-  - 🇬🇧GB-82.38.31.61-0140
   - 🇨🇦CA-51.222.12.127-0198
   - 🇸🇬99@oneclickvpnkeys
   - 🇩🇪[www.v2nodes.com] ss-DE-1592...
@@ -6085,7 +5769,6 @@ proxy-groups:
   - 🇺🇸US_speednode_0131
   - 🇺🇸US_speednode_0134
   - 🇺🇸US_speednode_0140
-  - 🇬🇧GB-82.38.31.181-5584
   - 🇫🇷https://github.com/*********-*...
   - 🇬🇧[www.v2nodes.com] ss-AT-1595...
   - 🇳🇱NL_1|2.3MB/s
@@ -6108,10 +5791,7 @@ proxy-groups:
   - '🇺🇸美国 | USA #5'
   - '🇮🇹意大利 | ITA #2'
   - 🇺🇸US-95.215.201.18-2379
-  - 🇬🇧GB-82.38.31.35-0106
   - '🇮🇹意大利 | ITA #1'
-  - 🇹🇼100@oneclickvpnkeys 2
-  - 🇹🇼98@oneclickvpnkeys 2
   - 🇸🇪32@oneclickvpnkeys
   - 🇸🇪93@oneclickvpnkeys 2
   - 🇩🇪DE_5|1.4MB/s
@@ -6149,7 +5829,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇫🇷_FR_法国_IPV4 (2)
   - 🇰🇷205310 | ⚡️Telegram - t.me/S...
-  - 🇹🇼205308 | ⚡️Telegram - t.me/S...
   - 🇭🇰205301 | ⚡️Telegram - t.me/S...
   - 🇺🇸US-172.111.38.72-2912
   - 🇦🇹AT-152.53.1.57-2864
@@ -6165,7 +5844,6 @@ proxy-groups:
   - 🇺🇸US-84.20.27.183-2476
   - 🇺🇸US-169.197.142.68-2470
   - 🇺🇸US-167.88.61.175-1386
-  - 🇸🇬SG-149.88.107.74-2459
   - 🇫🇷FR-172.99.189.142-2416
   - 🇫🇷FR-23.162.152.22-2413
   - 🇫🇷FR-167.17.64.22-2418
@@ -6188,20 +5866,17 @@ proxy-groups:
   - 🇺🇸US-23.230.52.119-2926
   - 🇺🇸US_9|1.5MB/s
   - 🇺🇸US_11|2.7MB/s|P002-260618
-  - _SC_塞舌尔->🇳🇱_NL_荷兰_IPV4
   - 机场推荐:dafei.de 美国 89_IPV4
   - 🇺🇸US_10|3.6MB/s|R002-260618
   - 🇭🇰HK_1|1.1MB/s
   - 🇮🇹IT_6|1.8MB/s
   - 美国 | USA 2
-  - 🇺🇸美国 | USA 8
   - 🇨🇦CA-216.152.147.85-0604
   - 🇸🇬33@oneclickvpnkeys
   - 🇺🇸97@oneclickvpnkeys
   - 🇺🇸US-173.244.56.6-0254
   - 🇬🇧GB-141.98.101.181-0249
   - 🇺🇸US-173.244.56.9-0136
-  - 爱沙尼亚 V2CROSS.COM
   - 🇺🇸⚙️75@oneclickvpnkeys
   - 🇬🇧GB-141.98.101.178-0470
   - 🇬🇧GB-141.98.101.182-5603
@@ -6216,16 +5891,12 @@ proxy-groups:
   - 🇺🇸US-15.204.247.244-0184
   - 🇺🇸US_25|3.2MB/s
   - 🇺🇸US-216.106.186.33-0173
-  - 🇳🇱美国 Xerox
   - 🇮🇳IN-152.67.8.205-5695
   - 🇷🇺RU-130.49.189.158-0261
   - 🇬🇧GB-82.38.31.191-0138
-  - 🇬🇧GB-82.38.31.193-0130
-  - 🇬🇧GB-82.38.31.192-0136
   - 🇬🇧GB-82.38.31.213-0567
   - 🇬🇧GB-82.38.31.178-0568
   - 🇬🇧GB-82.38.31.210-0177
-  - 🇳🇱NL-193.29.139.223-0196
   - 🇳🇱NL-193.29.139.168-0185
   - 🇬🇧GB-82.38.31.194-0191
   - 🇬🇧GB-82.38.31.207-0223
@@ -6336,7 +6007,6 @@ proxy-groups:
   - 🇦🇪AE-151.247.78.45-0299
   - 🇺🇸US-185.155.103.209-0188
   - 🇯🇵JP-163.8.44.18-5729
-  - 🇬🇧GB-82.38.31.201-0283
   - 🇬🇧GB-82.153.233.9-0263
   - 🇩🇪DE-151.242.31.36-0341
   - 🇨🇭CH-178.94.213.18-0261
@@ -6457,7 +6127,6 @@ proxy-groups:
   - 🇩🇪DE-64.204.147.81-0073
   - 🇺🇸US-38.86.135.39-0160
   - 🇬🇧GB-172.99.190.13-0100
-  - 🇳🇱NL-89.222.112.197-0136
   - 🇬🇧GB-172.99.190.149-0102
   - 🇳🇬NG-31.57.98.9-1290
   - 🇿🇦ZA-217.217.207.18-0233
@@ -6478,7 +6147,6 @@ proxy-groups:
   - 🇩🇪DE-64.204.147.135-0071
   - 🇩🇪DE-64.204.147.63-3777
   - 🇩🇪DE-64.204.147.27-3815
-  - 🇫🇷FR-54.36.209.221-0405
   - 🇩🇪DE-64.204.147.72-3809
   - 🇬🇧GB-66.163.117.245-0106
   - 🇩🇪美国 加州#2
@@ -6511,13 +6179,15 @@ proxy-groups:
   - 🇮🇹新西兰 V2CROSS.COM 2
   - 🇫🇷美国 华盛顿Cogent通信公司#2
   - 巴西圣保罗 CloudFlare节点 2
-  - 🇰🇿罗马尼亚 V2CROSS.COM
   - 🇮🇹IT-202.50.253.56-2731
   - 🇩🇪DE-151.242.31.144-5615
   - 🇺🇸印度尼西亚 V2CROSS.COM
   - 美国 CloudFlare节点#2
-  - 瑞典 V2CROSS.COM
-  - 🇳🇱以色列 V2CROSS.COM
+  - 🇺🇸US-216.167.38.175-2796
+  - 🇫🇷美国 V2CROSS.COM
+  - 🇺🇸北美地区 V2CROSS.COM
+  - 🇺🇸美国 科罗拉多州NTT(美国)通信公司
+  - 🇳🇱荷兰 V2CROSS.COM
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
