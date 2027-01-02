@@ -174,16 +174,46 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
+- name: 美国-001
+  type: vmess
+  network: http
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  server: 172.245.106.236
+  port: 52080
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+- name: 美国-002
+  type: vmess
+  network: http
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  server: 172.245.106.236
+  port: 23567
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
 - name: 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 138.199.35.215
   port: 9002
-  skip-cert-verify: true
-  tls: true
-- name: 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  type: http
-  server: 209.148.53.153
-  port: 8090
   skip-cert-verify: true
   tls: true
 - name: 美国-007 |1.0MB/s|TK-US|GPT⁺-US
@@ -296,8 +326,9 @@ proxy-groups:
   - 罗马尼亚-018 |586KB/s
   - 罗马尼亚-019 |557KB/s
   - 罗马尼亚-020 |554KB/s
+  - 美国-001
+  - 美国-002
   - 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-007 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
@@ -334,8 +365,9 @@ proxy-groups:
   - 罗马尼亚-018 |586KB/s
   - 罗马尼亚-019 |557KB/s
   - 罗马尼亚-020 |554KB/s
+  - 美国-001
+  - 美国-002
   - 美国-004 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-006 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-007 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
